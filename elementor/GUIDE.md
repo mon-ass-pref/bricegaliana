@@ -39,3 +39,9 @@ Les fenêtres légales restent des emplacements à compléter. Le bloc exporté 
 Le code reprend la version validée de la maquette. Les fichiers peuvent être vérifiés automatiquement, mais l’affichage final dépend aussi des réglages Elementor, du thème et des extensions WordPress. Contrôler la page publiée sur ordinateur et téléphone après collage.
 
 Documentation Elementor : https://elementor.com/help/edit-html-elementor/
+
+## Mise à jour pleine largeur — Version 2
+
+Les neuf codes incluent une correction des conteneurs WordPress et Elementor qui les entourent : largeur maximale supprimée, marges et padding externes à zéro, aucun espace entre les widgets. Les espacements internes du design sont conservés. Le menu est fixé sur toute la largeur du navigateur. Les règles visent uniquement les conteneurs contenant un bloc Galiana.
+
+Pour une page déjà construite : recharger la page de copie, recopier chaque bloc et remplacer intégralement le contenu de son widget HTML. Enregistrer, puis contrôler la page dans un nouvel onglet. Il ne faut pas ajouter le nouveau code à la suite de l’ancien ni créer des doublons de widgets.

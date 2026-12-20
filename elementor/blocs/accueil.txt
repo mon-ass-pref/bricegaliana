@@ -1,3 +1,4 @@
+<!-- VERSION 2 : pleine largeur, sans espaces entre les widgets. Remplacer tout le code du widget. -->
 <!-- GALIANA BRICE · Accueil · grande bannière · Coller le code entier dans un widget HTML Elementor -->
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;450;500;550;600;650;700&display=swap');
@@ -103,6 +104,13 @@
 }
 
 #gb-block-accueil{width:100%;margin:0;text-align:left}#gb-block-accueil a{box-shadow:none}#gb-block-accueil button{border-radius:0;text-transform:none;letter-spacing:normal}#gb-block-accueil [id]{scroll-margin-top:110px}#gb-block-accueil img{border-radius:0}.elementor-widget-html:has(#gb-block-accueil){margin-block-end:0;--kit-widget-spacing:0px}
+
+body:has(#gb-block-accueil){margin:0!important;padding:0!important}
+:is(#page,#content,#primary,#main,.site,.site-content,.site-main,.content-area,.entry-content,.page-content,.hentry,.entry,.wp-site-blocks,.wp-block-post-content,.elementor):has(#gb-block-accueil){box-sizing:border-box!important;width:100%!important;max-width:none!important;min-width:0!important;margin:0!important;padding:0!important}
+:is(.e-con,.e-con-inner,.elementor-section,.elementor-container,.elementor-column,.elementor-column-wrap,.elementor-widget-wrap,.elementor-widget-html,.elementor-widget-container):has(#gb-block-accueil){box-sizing:border-box!important;width:100%!important;max-width:none!important;min-width:0!important;margin:0!important;padding:0!important;gap:0!important;row-gap:0!important;column-gap:0!important;--container-max-width:100%;--content-width:100%;--widgets-spacing:0px;--widgets-spacing-row:0px;--widgets-spacing-column:0px;--kit-widget-spacing:0px;--gap:0px;--row-gap:0px;--column-gap:0px;--padding-top:0px;--padding-right:0px;--padding-bottom:0px;--padding-left:0px}
+.elementor-widget-html:has(#gb-block-accueil),.elementor-widget-container:has(#gb-block-accueil){display:block!important;align-self:stretch!important;min-height:0!important}
+#gb-block-accueil{display:flow-root;box-sizing:border-box!important;width:100%!important;max-width:none!important;min-width:0!important;margin:0!important;padding:0!important}
+#gb-block-accueil>:is(header,section,main,footer,.signature-band){box-sizing:border-box!important;width:100%!important;max-width:none!important;margin:0!important}
 
 </style>
 <div class="gb-elementor" id="gb-block-accueil">
