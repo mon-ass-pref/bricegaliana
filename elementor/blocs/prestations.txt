@@ -1,4 +1,4 @@
-<!-- VERSION 3 : menu agrandi, formulaire integre et ancres immediates. Remplacer tout le code du widget. -->
+<!-- VERSION 4 : prestations dépliables et taille des petits titres -->
 <!-- GALIANA BRICE · Prestations · Coller le code entier dans un widget HTML Elementor -->
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;450;500;550;600;650;700&display=swap');
@@ -22,40 +22,47 @@
 #gb-block-prestations .section-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:60px;margin-bottom:50px}
 #gb-block-prestations .section-heading h2{margin-top:17px}
 #gb-block-prestations h2{font-size:clamp(42px,4vw,62px);letter-spacing:-1.4px;color:var(--gb-wine)}
-#gb-block-prestations .section-heading>p{max-width:310px;font-size:13px;color:var(--gb-muted);line-height:1.9;padding-bottom:5px}
+
+/* Taille des petits titres de toute la page Galiana */
+.gb-elementor[id^="gb-block-"]{--gb-eyebrow-font-size:12px!important}
 #gb-block-prestations .service-list{border-top:1px solid var(--gb-border)}
-#gb-block-prestations .service-row{display:grid;grid-template-columns:1fr 1.1fr 50px;align-items:center;gap:20px;padding:27px 5px;border-bottom:1px solid var(--gb-border);transition:background .2s}
-#gb-block-prestations .service-row:hover{background:#efe8db}
-#gb-block-prestations .service-row h3{font-size:35px;color:var(--gb-wine)}
-#gb-block-prestations .service-row p{font-size:12px;line-height:1.8;color:var(--gb-muted);max-width:330px}
-#gb-block-prestations .round-arrow{border:1px solid var(--gb-border);border-radius:50%;width:43px;height:43px;display:grid;place-items:center;font-size:23px;color:var(--gb-wine)}
-#gb-block-prestations .service-footnote{margin-top:24px;text-align:right;color:var(--gb-muted);font-size:11px}
-#gb-block-prestations .service-footnote a{color:var(--gb-wine);border-bottom:1px solid var(--gb-gold);padding-bottom:5px;margin-left:6px}
-@media(max-width:1150px){#gb-block-prestations .section{padding:75px 6%}
+#gb-block-prestations .gb-service{border:0;border-bottom:1px solid var(--gb-border);margin:0;padding:0}
+#gb-block-prestations .gb-service summary{display:block;cursor:pointer;list-style:none;padding:0;background:none;color:var(--gb-wine)}
+#gb-block-prestations .gb-service summary::-webkit-details-marker{display:none}
+#gb-block-prestations .gb-service summary::marker{content:""}
+#gb-block-prestations .gb-service summary:focus-visible{outline:2px solid var(--gb-wine);outline-offset:3px}
+#gb-block-prestations .gb-service h3{display:grid;grid-template-columns:36px minmax(0,0.84fr) minmax(0,1.16fr) 44px;align-items:center;gap:24px;padding:26px 6px;font-size:clamp(32px,3vw,42px);line-height:1.1;letter-spacing:-.02em;color:var(--gb-wine);text-transform:none}
+#gb-block-prestations .gb-service svg{display:block;color:#967844}
+#gb-block-prestations .gb-teaser{font:400 15px/1.55 var(--gb-sans);color:#675952;letter-spacing:normal;max-width:43ch}
+#gb-block-prestations .gb-toggle{width:44px;height:44px;position:relative;border:1px solid #c5b495;border-radius:50%;color:var(--gb-wine)}
+#gb-block-prestations .gb-toggle::before,#gb-block-prestations .gb-toggle::after{content:"";position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);background:currentColor;width:16px;height:2px}
+#gb-block-prestations .gb-toggle::after{width:2px;height:16px}
+#gb-block-prestations .gb-service[open] .gb-toggle::after{display:none}
+#gb-block-prestations .gb-service[open] .gb-toggle,#gb-block-prestations summary:hover .gb-toggle,#gb-block-prestations summary:focus-visible .gb-toggle{background:var(--gb-wine);color:var(--gb-paper);border-color:var(--gb-wine)}
+#gb-block-prestations .gb-description{padding:0 66px 32px}
+#gb-block-prestations .gb-description p{border-left:2px solid var(--gb-gold);padding-left:22px;max-width:75ch;font:400 16px/1.8 var(--gb-sans);color:#51433d}
+#gb-block-prestations .service-footnote{display:flex;align-items:baseline;justify-content:space-between;gap:14px 28px;flex-wrap:wrap;margin-top:30px;font-size:14px;color:#675952}
+#gb-block-prestations .service-footnote a{color:var(--gb-wine);border-bottom:1px solid var(--gb-gold);font-weight:600;padding-bottom:4px}
+#gb-block-prestations .service-footnote span{font-size:18px;margin-left:10px}
+@media(max-width:1150px){#gb-block-prestations .section{padding:75px 6%}}
+@media(max-width:850px){
+#gb-block-prestations .gb-service h3{grid-template-columns:30px 1fr 44px;gap:6px 14px;padding:22px 0;font-size:32px}
+#gb-block-prestations .gb-service svg{width:28px;height:28px}
+#gb-block-prestations .gb-teaser{grid-column:2;grid-row:2;font-size:14px}
+#gb-block-prestations .gb-toggle{grid-column:3;grid-row:1/3}
+#gb-block-prestations .gb-description{padding:0 0 25px 44px}
 }
-@media(max-width:1050px){#gb-block-prestations .section-heading{gap:35px}
-#gb-block-prestations .section-heading>p{max-width:240px;font-size:12px}
-#gb-block-prestations .section-heading h2{font-size:46px}
-#gb-block-prestations .service-row{grid-template-columns:1fr 1.1fr 36px;gap:12px}
-#gb-block-prestations .service-row h3{font-size:30px}
-#gb-block-prestations .service-row p{font-size:11px}
-#gb-block-prestations .round-arrow{width:35px;height:35px}
-}
-@media(max-width:650px){#gb-block-prestations .section{padding:60px 6%}
+@media(max-width:650px){
+#gb-block-prestations .section{padding:60px 6%}
 #gb-block-prestations .section-heading{display:block;margin-bottom:32px}
-#gb-block-prestations .section-heading>p{max-width:100%;margin-top:23px;font-size:13px}
-#gb-block-prestations .section-heading h2{font-size:46px}
-#gb-block-prestations .eyebrow{font-size:9px;letter-spacing:1.7px}
-#gb-block-prestations .service-row{grid-template-columns:1fr 35px;gap:10px;padding:22px 0}
-#gb-block-prestations .service-row h3{font-size:32px}
-#gb-block-prestations .service-row p{grid-column:1;grid-row:2;font-size:12px;max-width:280px}
-#gb-block-prestations .round-arrow{grid-column:2;grid-row:1/3}
-#gb-block-prestations .service-footnote{text-align:left;font-size:11px;line-height:2}
-#gb-block-prestations .service-footnote a{display:inline-block}
+#gb-block-prestations .section-heading h2{font-size:clamp(36px,8.5vw,46px)}
+#gb-block-prestations .gb-service h3{font-size:clamp(25px,7.3vw,32px);column-gap:9px;grid-template-columns:26px minmax(0,1fr) 38px}
+#gb-block-prestations .gb-toggle{height:38px;width:38px}
+#gb-block-prestations .gb-description{padding-left:0}
+#gb-block-prestations .gb-description p{padding-left:15px;line-height:1.7}
 }
-@media(prefers-reduced-motion:reduce){#gb-block-prestations,#gb-block-prestations *{transition:none!important}
-}
-#gb-block-prestations{--gb-eyebrow-font-size:10px}
+@media(max-width:360px){#gb-block-prestations .gb-service svg{display:none}#gb-block-prestations .gb-service h3{grid-template-columns:1fr 38px}#gb-block-prestations .gb-teaser{grid-column:1}#gb-block-prestations .gb-toggle{grid-column:2}}
+
 #gb-block-prestations .eyebrow{font-size:var(--gb-eyebrow-font-size);letter-spacing:1.8px;line-height:1.7;font-weight:600}
 
 #gb-block-prestations{width:100%;margin:0;text-align:left}#gb-block-prestations a{box-shadow:none}#gb-block-prestations button{border-radius:0;text-transform:none;letter-spacing:normal}#gb-block-prestations [id]{scroll-margin-top:110px}#gb-block-prestations img{border-radius:0}.elementor-widget-html:has(#gb-block-prestations){margin-block-end:0;--kit-widget-spacing:0px}
@@ -73,12 +80,44 @@ body:has(#gb-block-prestations){margin:0!important;padding:0!important}
 <section class="section services" id="gb-prestations" aria-labelledby="gb-services-title">
     <div class="section-heading"><div><p class="eyebrow">LES PRESTATIONS</p><h2 id="gb-services-title">Vos envies.<br><em>Un nouvel espace.</em></h2></div></div>
     <div class="service-list">
-      <a href="/#gb-contact-form" class="service-row"><h3>Rénovation</h3><p>Redonnez vie à votre intérieur.</p><span class="round-arrow" aria-hidden="true">↗</span></a>
-      <a href="/#gb-contact-form" class="service-row"><h3>Transformation</h3><p>Je repense vos espaces pour les adapter à votre quotidien.</p><span class="round-arrow" aria-hidden="true">↗</span></a>
-      <a href="/#gb-contact-form" class="service-row"><h3>Aménagement</h3><p>J’aménage vos espaces, à l’intérieur comme à l’extérieur.</p><span class="round-arrow" aria-hidden="true">↗</span></a>
-      <a href="/#gb-contact-form" class="service-row"><h3>Multi-services</h3><p>Je réalise vos travaux de finition et d’entretien.</p><span class="round-arrow" aria-hidden="true">↗</span></a>
+      <details class="gb-service">
+        <summary><h3>
+          <svg width="34" height="34" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 13h26v2a6 6 0 0 1-6 6H9a6 6 0 0 1-6-6z M6 13V6a3 3 0 0 1 6 0v1 M10 7h4 M9 21l-1 3 M23 21l1 3"/></svg>
+          <span class="gb-name">Rénovation</span>
+          <span class="gb-teaser">Redonnez vie à votre intérieur.</span>
+          <span class="gb-toggle" aria-hidden="true"></span>
+        </h3></summary>
+        <div class="gb-description"><p>Vous n’utilisez plus votre baignoire et vous aimeriez une douche plus facile d’accès ? Pour rénover votre salle de bains, je commence par regarder avec vous la place dont on dispose. Où poser les serviettes en sortant de la douche ? Est-ce que le tiroir du meuble vasque s’ouvrira en grand ? Ces petits détails guident la suite des travaux, du choix des équipements à la pose du carrelage.</p></div>
+      </details>
+      <details class="gb-service">
+        <summary><h3>
+          <svg width="34" height="34" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 5h26v20H3z M3 13h26 M14 13v12 M14 19h15 M8 17v3 M20 16h3 M20 22h3 M6 13V9h4v2"/></svg>
+          <span class="gb-name">Transformation</span>
+          <span class="gb-teaser">Une cuisine où l’on peut enfin cuisiner à deux.</span>
+          <span class="gb-toggle" aria-hidden="true"></span>
+        </h3></summary>
+        <div class="gb-description"><p>Quand la porte du four bloque le passage ou qu’il manque toujours un bout de plan de travail, on finit par s’y habituer. Pour la rénovation de votre cuisine, je vous demande d’abord ce qui vous gêne au quotidien. Selon la configuration de la pièce, je peux reprendre une cloison en placo, déplacer les meubles ou revoir la disposition des rangements pour vous laisser plus de place.</p></div>
+      </details>
+      <details class="gb-service">
+        <summary><h3>
+          <svg width="34" height="34" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 14 14 4l12 10 M5 12v14h13 M10 26V16h6v10 M25 26v-6 M25 20c-7 0-5-7 0-12 5 5 7 12 0 12z M21 26h8"/></svg>
+          <span class="gb-name">Aménagement</span>
+          <span class="gb-teaser">De l’entrée de la maison au coin repas sur la terrasse.</span>
+          <span class="gb-toggle" aria-hidden="true"></span>
+        </h3></summary>
+        <div class="gb-description"><p>Vous aimeriez ranger les chaussures dans l’entrée sans encombrer le passage ? Ou installer une grande table sur la terrasse tout en gardant un accès au jardin ? Pour vos travaux d’aménagement intérieur et extérieur, je prends les mesures sur place. On regarde ensemble où vous circulez, ce que vous souhaitez garder et comment profiter des recoins que vous utilisez peu.</p></div>
+      </details>
+      <details class="gb-service">
+        <summary><h3>
+          <svg width="34" height="34" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h18v8H4z M22 9h5v7l-12 2v3 M13 21h4v7h-4z"/></svg>
+          <span class="gb-name">Multi-services</span>
+          <span class="gb-teaser">Les petits travaux et les finitions qui attendent depuis trop longtemps.</span>
+          <span class="gb-toggle" aria-hidden="true"></span>
+        </h3></summary>
+        <div class="gb-description"><p>Il reste une plinthe à poser, un trou à reboucher après le déplacement d’une étagère ou quelques retouches de peinture à faire ? Vous pouvez aussi me contacter pour ces petits travaux de finition et d’entretien. Si vous avez plusieurs choses en tête, faites-moi une liste. Je vous dirai ce que je peux regrouper lors d’une même intervention.</p></div>
+      </details>
     </div>
-    <p class="service-footnote">Un besoin particulier ? <a href="/#gb-contact-form">Présentez-moi votre projet <span aria-hidden="true">↗</span></a></p>
+    <div class="service-footnote"><p>Basé à Coursan, j’interviens dans l’Aude, l’Hérault et les Pyrénées-Orientales.</p><a href="/#gb-contact-form">Parlez-moi de votre projet <span aria-hidden="true">↗</span></a></div>
   </section>
 </div>
 <script>

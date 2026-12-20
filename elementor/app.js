@@ -17,14 +17,14 @@
   }
   async function codeFor(block){
     if(!cache.has(block.file)){
-      const response=await fetch('blocs/'+block.file+'?v=3',{cache:'no-store'});
+      const response=await fetch('blocs/'+block.file+'?v=4',{cache:'no-store'});
       if(!response.ok)throw new Error('Le code n’a pas pu être chargé. Actualise cette page.');
       cache.set(block.file,await response.text());
     }
     return configured(cache.get(block.file));
   }
   function makeCard(block){
-    const article=document.createElement('article');article.className='block'+(block.bonus?' bonus':'');
+    const article=document.createElement('article');article.id=block.id;article.className='block'+(block.bonus?' bonus':'');
     const head=document.createElement('div');head.className='block-head';
     const text=document.createElement('div');const title=document.createElement('h3');title.textContent=block.title;
     const note=document.createElement('p');note.className='description';note.textContent=block.note;text.append(title,note);
@@ -49,8 +49,9 @@
     });
     return article;
   }
-  fetch('catalogue.json?v=3',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('Chargement impossible. Actualise cette page.');return r.json()}).then(blocks=>{
+  fetch('catalogue.json?v=4',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('Chargement impossible. Actualise cette page.');return r.json()}).then(blocks=>{
     cards.replaceChildren();
     for(const block of blocks){if(block.bonus){const label=document.createElement('p');label.className='section-label';label.textContent='PAGE DEVIS GRATUIT · À PART';cards.append(label)}cards.append(makeCard(block))}
+    if(location.hash==='#prestations')document.getElementById('prestations')?.scrollIntoView({block:'center',behavior:'instant'});
   }).catch(e=>{cards.textContent=e.message;setStatus(e.message,true)});
 })();
