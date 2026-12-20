@@ -1,0 +1,57 @@
+[
+  {
+    "id": "menu",
+    "title": "En-tête et menu",
+    "file": "menu.txt",
+    "note": "Facultatif si tu conserves l’en-tête de ton thème."
+  },
+  {
+    "id": "accueil",
+    "title": "Accueil · grande bannière",
+    "file": "accueil.txt",
+    "note": "Le premier grand bloc avec le texte et la salle de bains."
+  },
+  {
+    "id": "bandeau",
+    "title": "Bandeau des activités",
+    "file": "bandeau.txt",
+    "note": "La bande bordeaux Rénovation · Transformation · Aménagement."
+  },
+  {
+    "id": "prestations",
+    "title": "Prestations",
+    "file": "prestations.txt",
+    "note": "Les quatre lignes présentant les prestations."
+  },
+  {
+    "id": "realisations",
+    "title": "Réalisations",
+    "file": "realisations.txt",
+    "note": "Les deux chantiers et leurs galeries de photos."
+  },
+  {
+    "id": "apropos",
+    "title": "À propos",
+    "file": "a-propos.txt",
+    "note": "La photo de Brice et sa présentation."
+  },
+  {
+    "id": "contact",
+    "title": "Contact",
+    "file": "contact.txt",
+    "note": "Téléphone, e-mail, départements et réseaux sociaux."
+  },
+  {
+    "id": "footer",
+    "title": "Pied de page",
+    "file": "pied-de-page.txt",
+    "note": "SIRET, crédit K. Lopez et fenêtres légales à compléter."
+  },
+  {
+    "id": "devis",
+    "title": "Page Devis gratuit",
+    "file": "devis-gratuit.txt",
+    "note": "À coller sur une autre page WordPress, intitulée Devis gratuit.",
+    "bonus": true
+  }
+]

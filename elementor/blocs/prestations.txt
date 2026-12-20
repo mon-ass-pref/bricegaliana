@@ -1,0 +1,98 @@
+<!-- GALIANA BRICE · Prestations · Coller le code entier dans un widget HTML Elementor -->
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;450;500;550;600;650;700&display=swap');
+#gb-block-prestations{--gb-wine:#591c1b;--gb-wine-dark:#391210;--gb-gold:#b8a075;--gb-cream:#f8f5ef;--gb-paper:#fffefa;--gb-ink:#302521;--gb-muted:#746962;--gb-border:#dcd4c9;--gb-serif:'Cormorant Garamond',Georgia,serif;--gb-sans:'DM Sans',Arial,sans-serif}
+#gb-block-prestations,#gb-block-prestations *{box-sizing:border-box}
+#gb-block-prestations{margin:0;background:var(--gb-cream);color:var(--gb-ink);font-family:var(--gb-sans);font-size:15px;line-height:1.7;-webkit-font-smoothing:antialiased}
+#gb-block-prestations img{max-width:100%;display:block}
+#gb-block-prestations a{color:inherit;text-decoration:none}
+#gb-block-prestations button{font:inherit}
+#gb-block-prestations button,#gb-block-prestations a{-webkit-tap-highlight-color:transparent}
+#gb-block-prestations button{cursor:pointer}
+#gb-block-prestations button:disabled{cursor:default}
+#gb-block-prestations a:focus-visible,#gb-block-prestations button:focus-visible{outline:3px solid var(--gb-gold);outline-offset:5px}
+#gb-block-prestations h1,#gb-block-prestations h2,#gb-block-prestations h3,#gb-block-prestations p,#gb-block-prestations figure{margin:0}
+#gb-block-prestations h1,#gb-block-prestations h2,#gb-block-prestations h3{font-family:var(--gb-serif);font-weight:500;line-height:1.04}
+#gb-block-prestations em{font-weight:400}
+#gb-block-prestations button[hidden],#gb-block-prestations a[hidden],#gb-block-prestations [hidden]{display:none!important}
+#gb-block-prestations .eyebrow{font-size:10px;letter-spacing:2.1px;font-weight:600;line-height:1.7;color:var(--gb-wine)}
+#gb-block-prestations h1{font-size:clamp(52px,5.6vw,90px);letter-spacing:-2.7px;color:var(--gb-wine)}
+#gb-block-prestations .section{padding:95px max(6%,calc((100vw - 1260px)/2))}
+#gb-block-prestations .section-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:60px;margin-bottom:50px}
+#gb-block-prestations .section-heading h2{margin-top:17px}
+#gb-block-prestations h2{font-size:clamp(42px,4vw,62px);letter-spacing:-1.4px;color:var(--gb-wine)}
+#gb-block-prestations .section-heading>p{max-width:310px;font-size:13px;color:var(--gb-muted);line-height:1.9;padding-bottom:5px}
+#gb-block-prestations .service-list{border-top:1px solid var(--gb-border)}
+#gb-block-prestations .service-row{display:grid;grid-template-columns:1fr 1.1fr 50px;align-items:center;gap:20px;padding:27px 5px;border-bottom:1px solid var(--gb-border);transition:background .2s}
+#gb-block-prestations .service-row:hover{background:#efe8db}
+#gb-block-prestations .service-row h3{font-size:35px;color:var(--gb-wine)}
+#gb-block-prestations .service-row p{font-size:12px;line-height:1.8;color:var(--gb-muted);max-width:330px}
+#gb-block-prestations .round-arrow{border:1px solid var(--gb-border);border-radius:50%;width:43px;height:43px;display:grid;place-items:center;font-size:23px;color:var(--gb-wine)}
+#gb-block-prestations .service-footnote{margin-top:24px;text-align:right;color:var(--gb-muted);font-size:11px}
+#gb-block-prestations .service-footnote a{color:var(--gb-wine);border-bottom:1px solid var(--gb-gold);padding-bottom:5px;margin-left:6px}
+@media(max-width:1150px){#gb-block-prestations .section{padding:75px 6%}
+}
+@media(max-width:1050px){#gb-block-prestations .section-heading{gap:35px}
+#gb-block-prestations .section-heading>p{max-width:240px;font-size:12px}
+#gb-block-prestations .section-heading h2{font-size:46px}
+#gb-block-prestations .service-row{grid-template-columns:1fr 1.1fr 36px;gap:12px}
+#gb-block-prestations .service-row h3{font-size:30px}
+#gb-block-prestations .service-row p{font-size:11px}
+#gb-block-prestations .round-arrow{width:35px;height:35px}
+}
+@media(max-width:650px){#gb-block-prestations .section{padding:60px 6%}
+#gb-block-prestations .section-heading{display:block;margin-bottom:32px}
+#gb-block-prestations .section-heading>p{max-width:100%;margin-top:23px;font-size:13px}
+#gb-block-prestations .section-heading h2{font-size:46px}
+#gb-block-prestations .eyebrow{font-size:9px;letter-spacing:1.7px}
+#gb-block-prestations .service-row{grid-template-columns:1fr 35px;gap:10px;padding:22px 0}
+#gb-block-prestations .service-row h3{font-size:32px}
+#gb-block-prestations .service-row p{grid-column:1;grid-row:2;font-size:12px;max-width:280px}
+#gb-block-prestations .round-arrow{grid-column:2;grid-row:1/3}
+#gb-block-prestations .service-footnote{text-align:left;font-size:11px;line-height:2}
+#gb-block-prestations .service-footnote a{display:inline-block}
+}
+@media(prefers-reduced-motion:reduce){#gb-block-prestations,#gb-block-prestations *{transition:none!important}
+}
+#gb-block-prestations{--gb-eyebrow-font-size:10px}
+#gb-block-prestations .eyebrow{font-size:var(--gb-eyebrow-font-size);letter-spacing:1.8px;line-height:1.7;font-weight:600}
+
+#gb-block-prestations{width:100%;margin:0;text-align:left}#gb-block-prestations a{box-shadow:none}#gb-block-prestations button{border-radius:0;text-transform:none;letter-spacing:normal}#gb-block-prestations [id]{scroll-margin-top:110px}#gb-block-prestations img{border-radius:0}.elementor-widget-html:has(#gb-block-prestations){margin-block-end:0;--kit-widget-spacing:0px}
+
+</style>
+<div class="gb-elementor" id="gb-block-prestations">
+<section class="section services" id="gb-prestations" aria-labelledby="gb-services-title">
+    <div class="section-heading"><div><p class="eyebrow">LES PRESTATIONS</p><h2 id="gb-services-title">Vos envies.<br><em>Un nouvel espace.</em></h2></div></div>
+    <div class="service-list">
+      <a href="/devis-gratuit/" class="service-row" target="_blank" rel="noopener noreferrer" title="Ouvrir la demande de devis dans un nouvel onglet"><h3>Rénovation</h3><p>Redonnez vie à votre intérieur.</p><span class="round-arrow" aria-hidden="true">↗</span></a>
+      <a href="/devis-gratuit/" class="service-row" target="_blank" rel="noopener noreferrer" title="Ouvrir la demande de devis dans un nouvel onglet"><h3>Transformation</h3><p>Je repense vos espaces pour les adapter à votre quotidien.</p><span class="round-arrow" aria-hidden="true">↗</span></a>
+      <a href="/devis-gratuit/" class="service-row" target="_blank" rel="noopener noreferrer" title="Ouvrir la demande de devis dans un nouvel onglet"><h3>Aménagement</h3><p>J’aménage vos espaces, à l’intérieur comme à l’extérieur.</p><span class="round-arrow" aria-hidden="true">↗</span></a>
+      <a href="/devis-gratuit/" class="service-row" target="_blank" rel="noopener noreferrer" title="Ouvrir la demande de devis dans un nouvel onglet"><h3>Multi-services</h3><p>Je réalise vos travaux de finition et d’entretien.</p><span class="round-arrow" aria-hidden="true">↗</span></a>
+    </div>
+    <p class="service-footnote">Un besoin particulier ? <a href="/devis-gratuit/" target="_blank" rel="noopener noreferrer" title="Ouvrir la demande de devis dans un nouvel onglet">Présentez-moi votre projet <span aria-hidden="true">↗</span></a></p>
+  </section>
+</div>
+<script>
+(function(){
+  const init=function(){
+    const root=document.getElementById('gb-block-prestations');
+    if(!root || root.dataset.gbReady==='1')return;
+    root.dataset.gbReady='1';
+    root.addEventListener('click',event=>{
+      const link=event.target.closest('a[href]');
+      if(!link||link.target==='_blank'||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey||event.button>0)return;
+      const url=new URL(link.href,location.href);
+      if(url.origin!==location.origin||url.pathname.replace(/\/$/,'')!==location.pathname.replace(/\/$/,'')||!url.hash.startsWith('#gb-'))return;
+      const target=document.getElementById(url.hash.slice(1));if(!target)return;
+      event.preventDefault();event.stopPropagation();
+      const header=document.querySelector('#gb-block-menu .site-header');
+      const offset=header?header.getBoundingClientRect().bottom:0;
+      window.scrollTo({top:target.getBoundingClientRect().top+window.scrollY-offset-8,behavior:'instant'});
+      if(location.hash!==url.hash)history.pushState(null,'',url.hash);
+    });
+
+  };
+  init();
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});
+})();
+</script>

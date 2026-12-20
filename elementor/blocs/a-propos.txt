@@ -1,0 +1,94 @@
+<!-- GALIANA BRICE · À propos · Coller le code entier dans un widget HTML Elementor -->
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;450;500;550;600;650;700&display=swap');
+#gb-block-apropos{--gb-wine:#591c1b;--gb-wine-dark:#391210;--gb-gold:#b8a075;--gb-cream:#f8f5ef;--gb-paper:#fffefa;--gb-ink:#302521;--gb-muted:#746962;--gb-border:#dcd4c9;--gb-serif:'Cormorant Garamond',Georgia,serif;--gb-sans:'DM Sans',Arial,sans-serif}
+#gb-block-apropos,#gb-block-apropos *{box-sizing:border-box}
+#gb-block-apropos{margin:0;background:var(--gb-cream);color:var(--gb-ink);font-family:var(--gb-sans);font-size:15px;line-height:1.7;-webkit-font-smoothing:antialiased}
+#gb-block-apropos img{max-width:100%;display:block}
+#gb-block-apropos a{color:inherit;text-decoration:none}
+#gb-block-apropos button{font:inherit}
+#gb-block-apropos button,#gb-block-apropos a{-webkit-tap-highlight-color:transparent}
+#gb-block-apropos button{cursor:pointer}
+#gb-block-apropos button:disabled{cursor:default}
+#gb-block-apropos a:focus-visible,#gb-block-apropos button:focus-visible{outline:3px solid var(--gb-gold);outline-offset:5px}
+#gb-block-apropos h1,#gb-block-apropos h2,#gb-block-apropos h3,#gb-block-apropos p,#gb-block-apropos figure{margin:0}
+#gb-block-apropos h1,#gb-block-apropos h2,#gb-block-apropos h3{font-family:var(--gb-serif);font-weight:500;line-height:1.04}
+#gb-block-apropos em{font-weight:400}
+#gb-block-apropos button[hidden],#gb-block-apropos a[hidden],#gb-block-apropos [hidden]{display:none!important}
+#gb-block-apropos .button{display:inline-flex;align-items:center;justify-content:center;gap:32px;padding:7px 25px;border:1px solid var(--gb-wine);background:var(--gb-wine);color:white;line-height:1.4;font-size:13px;font-weight:500;transition:background .2s,color .2s}
+#gb-block-apropos .button:hover{background:var(--gb-wine-dark)}
+#gb-block-apropos .button>span{font-size:20px;font-weight:400;line-height:1}
+#gb-block-apropos .eyebrow{font-size:10px;letter-spacing:2.1px;font-weight:600;line-height:1.7;color:var(--gb-wine)}
+#gb-block-apropos h1{font-size:clamp(52px,5.6vw,90px);letter-spacing:-2.7px;color:var(--gb-wine)}
+#gb-block-apropos h2{font-size:clamp(42px,4vw,62px);letter-spacing:-1.4px;color:var(--gb-wine)}
+#gb-block-apropos .about{display:grid;grid-template-columns:1fr 1.06fr;background:var(--gb-wine);color:var(--gb-cream)}
+#gb-block-apropos .about-image{position:relative;min-height:650px}
+#gb-block-apropos .about-image>img{width:100%;height:100%;position:absolute;object-fit:cover}
+#gb-block-apropos .image-label{position:absolute;bottom:25px;left:30px;background:var(--gb-paper);color:var(--gb-wine);font-size:9px;letter-spacing:1.5px;padding:12px 16px}
+#gb-block-apropos .about-copy{padding:80px 13%}
+#gb-block-apropos .about-copy .eyebrow{color:#d1ba94}
+#gb-block-apropos .about-copy h2{color:var(--gb-cream);margin:20px 0 27px;font-size:59px}
+#gb-block-apropos .about-copy>p:not(.eyebrow){font-size:13px;line-height:1.95;color:#e0cdca;max-width:370px;margin-bottom:15px}
+#gb-block-apropos .button-gold{background:var(--gb-gold);border-color:var(--gb-gold);color:var(--gb-wine-dark);margin-top:12px}
+#gb-block-apropos .button-gold:hover{background:#cab58f}
+#gb-block-apropos .about-signature{font-family:'Allura',cursive;font-size:46px;font-style:normal;margin-top:33px;line-height:1}
+#gb-block-apropos .about-signature span{display:block;font-family:var(--gb-sans);font-size:8px;font-style:normal;letter-spacing:3px;margin-top:10px;color:var(--gb-gold)}
+@media(max-width:1150px){#gb-block-apropos .about-copy{padding:65px 10%}
+#gb-block-apropos .about-copy h2{font-size:49px}
+}
+@media(max-width:1050px){#gb-block-apropos .about-image{min-height:590px}
+#gb-block-apropos .about-copy{padding:60px 10%}
+#gb-block-apropos .about-copy h2{font-size:43px}
+#gb-block-apropos .about-copy>p:not(.eyebrow){font-size:12px}
+#gb-block-apropos .about-copy .button{font-size:11px;gap:18px;padding:7px 18px}
+#gb-block-apropos .image-label{font-size:7px;left:15px}
+}
+@media(max-width:650px){#gb-block-apropos .eyebrow{font-size:9px;letter-spacing:1.7px}
+#gb-block-apropos .about{display:flex;flex-direction:column}
+#gb-block-apropos .about-image{min-height:340px;max-height:340px;overflow:hidden}
+#gb-block-apropos .about-image>img{object-position:50% 57%}
+#gb-block-apropos .image-label{font-size:8px;bottom:20px;left:6%}
+#gb-block-apropos .about-copy{padding:48px 6%}
+#gb-block-apropos .about-copy h2{font-size:52px}
+#gb-block-apropos .about-copy>p:not(.eyebrow){max-width:100%;font-size:13px}
+#gb-block-apropos .about-copy .button{font-size:12px}
+#gb-block-apropos .about-signature{margin-top:28px}
+}
+@media(prefers-reduced-motion:reduce){#gb-block-apropos,#gb-block-apropos *{transition:none!important}
+}
+#gb-block-apropos{--gb-eyebrow-font-size:10px}
+#gb-block-apropos .eyebrow{font-size:var(--gb-eyebrow-font-size);letter-spacing:1.8px;line-height:1.7;font-weight:600}
+#gb-block-apropos .about-image>img{object-position:center 42%}
+@media(max-width:650px){#gb-block-apropos .about-image>img{object-position:center 30%}
+}
+
+#gb-block-apropos{width:100%;margin:0;text-align:left}#gb-block-apropos a{box-shadow:none}#gb-block-apropos button{border-radius:0;text-transform:none;letter-spacing:normal}#gb-block-apropos [id]{scroll-margin-top:110px}#gb-block-apropos img{border-radius:0}.elementor-widget-html:has(#gb-block-apropos){margin-block-end:0;--kit-widget-spacing:0px}
+
+</style>
+<div class="gb-elementor" id="gb-block-apropos">
+<section class="about" id="gb-apropos" aria-labelledby="gb-about-title"><div class="about-image"><img src="https://mon-ass-pref.github.io/bricegaliana/assets/brice-au-travail.jpg" loading="lazy" alt="Brice au travail pendant la préparation d’un plancher en bois" width="1000" height="1250"><span class="image-label">DU PREMIER GESTE AUX FINITIONS.</span></div><div class="about-copy"><p class="eyebrow">À PROPOS</p><h2 id="gb-about-title">À l’écoute de vos envies.<br><em>Attentif aux détails.</em></h2><p>Ce que j’aime dans mon métier, c’est comprendre votre façon de vivre et transformer vos idées en un lieu dans lequel vous vous sentez bien.</p><p>Minutieux, je prends le temps de faire les choses avec soin, du premier échange aux dernières finitions. J’accorde autant d’importance à la qualité du travail qu’à la relation humaine : vous écouter, expliquer simplement et avancer avec vous, en confiance.</p><a class="button button-gold" href="/devis-gratuit/" target="_blank" rel="noopener noreferrer" title="Ouvrir la demande de devis dans un nouvel onglet">Échangeons sur votre projet <span aria-hidden="true">↗</span></a><div class="about-signature" aria-label="Signature : Brice Galliana">Brice Galliana</div></div></section>
+</div>
+<script>
+(function(){
+  const init=function(){
+    const root=document.getElementById('gb-block-apropos');
+    if(!root || root.dataset.gbReady==='1')return;
+    root.dataset.gbReady='1';
+    root.addEventListener('click',event=>{
+      const link=event.target.closest('a[href]');
+      if(!link||link.target==='_blank'||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey||event.button>0)return;
+      const url=new URL(link.href,location.href);
+      if(url.origin!==location.origin||url.pathname.replace(/\/$/,'')!==location.pathname.replace(/\/$/,'')||!url.hash.startsWith('#gb-'))return;
+      const target=document.getElementById(url.hash.slice(1));if(!target)return;
+      event.preventDefault();event.stopPropagation();
+      const header=document.querySelector('#gb-block-menu .site-header');
+      const offset=header?header.getBoundingClientRect().bottom:0;
+      window.scrollTo({top:target.getBoundingClientRect().top+window.scrollY-offset-8,behavior:'instant'});
+      if(location.hash!==url.hash)history.pushState(null,'',url.hash);
+    });
+
+  };
+  init();
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});
+})();
+</script>

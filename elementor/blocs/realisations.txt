@@ -1,0 +1,155 @@
+<!-- GALIANA BRICE · Réalisations · Coller le code entier dans un widget HTML Elementor -->
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;450;500;550;600;650;700&display=swap');
+#gb-block-realisations{--gb-wine:#591c1b;--gb-wine-dark:#391210;--gb-gold:#b8a075;--gb-cream:#f8f5ef;--gb-paper:#fffefa;--gb-ink:#302521;--gb-muted:#746962;--gb-border:#dcd4c9;--gb-serif:'Cormorant Garamond',Georgia,serif;--gb-sans:'DM Sans',Arial,sans-serif}
+#gb-block-realisations,#gb-block-realisations *{box-sizing:border-box}
+#gb-block-realisations{margin:0;background:var(--gb-cream);color:var(--gb-ink);font-family:var(--gb-sans);font-size:15px;line-height:1.7;-webkit-font-smoothing:antialiased}
+#gb-block-realisations img{max-width:100%;display:block}
+#gb-block-realisations a{color:inherit;text-decoration:none}
+#gb-block-realisations button{font:inherit}
+#gb-block-realisations button,#gb-block-realisations a{-webkit-tap-highlight-color:transparent}
+#gb-block-realisations button{cursor:pointer}
+#gb-block-realisations button:disabled{cursor:default}
+#gb-block-realisations a:focus-visible,#gb-block-realisations button:focus-visible{outline:3px solid var(--gb-gold);outline-offset:5px}
+#gb-block-realisations h1,#gb-block-realisations h2,#gb-block-realisations h3,#gb-block-realisations p,#gb-block-realisations figure{margin:0}
+#gb-block-realisations h1,#gb-block-realisations h2,#gb-block-realisations h3{font-family:var(--gb-serif);font-weight:500;line-height:1.04}
+#gb-block-realisations em{font-weight:400}
+#gb-block-realisations button[hidden],#gb-block-realisations a[hidden],#gb-block-realisations [hidden]{display:none!important}
+#gb-block-realisations .eyebrow{font-size:10px;letter-spacing:2.1px;font-weight:600;line-height:1.7;color:var(--gb-wine)}
+#gb-block-realisations h1{font-size:clamp(52px,5.6vw,90px);letter-spacing:-2.7px;color:var(--gb-wine)}
+#gb-block-realisations .text-link{display:inline-flex;align-items:center;justify-content:space-between;gap:17px;background:none;border:0;border-bottom:1px solid var(--gb-border);padding:6px 0;color:var(--gb-wine);font-size:11px;font-weight:600;text-align:left}
+#gb-block-realisations .text-link>span{font-size:18px}
+#gb-block-realisations .section{padding:95px max(6%,calc((100vw - 1260px)/2))}
+#gb-block-realisations .section-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:60px;margin-bottom:50px}
+#gb-block-realisations .section-heading h2{margin-top:17px}
+#gb-block-realisations h2{font-size:clamp(42px,4vw,62px);letter-spacing:-1.4px;color:var(--gb-wine)}
+#gb-block-realisations .section-heading>p{max-width:310px;font-size:13px;color:var(--gb-muted);line-height:1.9;padding-bottom:5px}
+#gb-block-realisations .projects{background:#eee8df}
+#gb-block-realisations .projects .section-heading{margin-bottom:58px}
+#gb-block-realisations .project{display:grid;grid-template-columns:1.6fr 1fr;gap:60px;align-items:center;margin-top:45px}
+#gb-block-realisations .project+.project{margin-top:75px;padding-top:70px;border-top:1px solid #d4c9bb}
+#gb-block-realisations .project-photos{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+#gb-block-realisations .project-photos figure{position:relative;overflow:hidden;aspect-ratio:3/4}
+#gb-block-realisations .project-photos img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+#gb-block-realisations .project-photos figure:hover img{transform:scale(1.025)}
+#gb-block-realisations .project-photos figcaption{position:absolute;top:15px;left:15px;background:var(--gb-paper);padding:6px 11px;font-size:8px;letter-spacing:1.5px;font-weight:650}
+#gb-block-realisations .project-photos figure:nth-child(2) figcaption{background:var(--gb-wine);color:white}
+#gb-block-realisations .project-details h3{font-size:42px;color:var(--gb-wine);margin:20px 0}
+#gb-block-realisations .project-details>p{font-size:13px;color:var(--gb-muted);line-height:1.9;max-width:290px;margin-bottom:19px}
+#gb-block-realisations .project-reverse{grid-template-columns:1fr 1.6fr}
+#gb-block-realisations .project-reverse .project-details{grid-column:1;grid-row:1}
+#gb-block-realisations .project-reverse .project-photos{grid-column:2;grid-row:1}
+#gb-block-realisations .gallery-dialog{border:0;background:var(--gb-cream);color:var(--gb-wine);padding:22px 28px;max-width:1000px;width:90vw;max-height:94dvh}
+#gb-block-realisations .gallery-dialog::backdrop{background:#251412e8}
+#gb-block-realisations .gallery-toolbar{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-bottom:16px}
+#gb-block-realisations .gallery-toolbar h2{font-size:27px;letter-spacing:0}
+#gb-block-realisations .gallery-close{background:none;border:1px solid var(--gb-border);padding:6px 13px;font-size:12px;color:var(--gb-wine)}
+#gb-block-realisations .gallery-stage{display:flex;align-items:center;justify-content:space-between;gap:15px}
+#gb-block-realisations .gallery-stage img{height:65dvh;width:calc(100% - 130px);object-fit:contain}
+#gb-block-realisations .gallery-stage button{background:var(--gb-wine);border:0;color:white;width:40px;height:40px;flex-shrink:0;font-size:21px}
+#gb-block-realisations .gallery-counter{text-align:center;font-size:12px;margin-top:15px}
+@media(max-width:1150px){#gb-block-realisations .section{padding:75px 6%}
+#gb-block-realisations .project{gap:35px}
+#gb-block-realisations .project-details h3{font-size:35px}
+}
+@media(max-width:1050px){#gb-block-realisations .section-heading{gap:35px}
+#gb-block-realisations .section-heading>p{max-width:240px;font-size:12px}
+#gb-block-realisations .section-heading h2{font-size:46px}
+#gb-block-realisations .project{grid-template-columns:1.4fr 1fr;gap:30px}
+#gb-block-realisations .project-reverse{grid-template-columns:1fr 1.4fr}
+#gb-block-realisations .project-details h3{font-size:31px}
+#gb-block-realisations .project-details .eyebrow{font-size:8px;letter-spacing:1.5px}
+#gb-block-realisations .project-details>p{font-size:12px}
+#gb-block-realisations .project-details .text-link{font-size:10px}
+}
+@media(max-width:650px){#gb-block-realisations .section{padding:60px 6%}
+#gb-block-realisations .section-heading{display:block;margin-bottom:32px}
+#gb-block-realisations .section-heading>p{max-width:100%;margin-top:23px;font-size:13px}
+#gb-block-realisations .section-heading h2{font-size:46px}
+#gb-block-realisations .eyebrow{font-size:9px;letter-spacing:1.7px}
+#gb-block-realisations .projects .section-heading{margin-bottom:35px}
+#gb-block-realisations .project,#gb-block-realisations .project-reverse{display:flex;flex-direction:column;gap:25px;margin-top:30px;align-items:stretch}
+#gb-block-realisations .project+.project{margin-top:40px;padding-top:40px}
+#gb-block-realisations .project-photos{gap:9px}
+#gb-block-realisations .project-photos figcaption{font-size:7px;letter-spacing:1px;top:9px;left:9px;padding:5px 8px}
+#gb-block-realisations .project-details h3{font-size:37px;margin:13px 0}
+#gb-block-realisations .project-details>p{max-width:100%;font-size:13px;margin-bottom:10px}
+#gb-block-realisations .project-details .eyebrow{font-size:9px}
+#gb-block-realisations .project-details .text-link{font-size:12px}
+#gb-block-realisations .gallery-dialog{width:96vw;padding:15px}
+#gb-block-realisations .gallery-toolbar h2{font-size:21px}
+#gb-block-realisations .gallery-close{font-size:10px;padding:6px 8px}
+#gb-block-realisations .gallery-stage{gap:6px}
+#gb-block-realisations .gallery-stage img{width:calc(100% - 70px);height:60dvh}
+#gb-block-realisations .gallery-stage button{width:29px;height:35px;font-size:18px}
+#gb-block-realisations .gallery-counter{font-size:10px}
+}
+@media(prefers-reduced-motion:reduce){#gb-block-realisations,#gb-block-realisations *{transition:none!important}
+}
+#gb-block-realisations{--gb-eyebrow-font-size:10px}
+#gb-block-realisations .eyebrow,#gb-block-realisations .project-details .eyebrow{font-size:var(--gb-eyebrow-font-size);letter-spacing:1.8px;line-height:1.7;font-weight:600}
+
+#gb-block-realisations{width:100%;margin:0;text-align:left}#gb-block-realisations a{box-shadow:none}#gb-block-realisations button{border-radius:0;text-transform:none;letter-spacing:normal}#gb-block-realisations [id]{scroll-margin-top:110px}#gb-block-realisations img{border-radius:0}.elementor-widget-html:has(#gb-block-realisations){margin-block-end:0;--kit-widget-spacing:0px}
+
+body.gb-gallery-open{overflow:hidden}
+
+</style>
+<div class="gb-elementor" id="gb-block-realisations">
+<section class="section projects" id="gb-realisations" aria-labelledby="gb-projects-title">
+    <div class="section-heading"><div><p class="eyebrow">LES RÉALISATIONS</p><h2 id="gb-projects-title">Des idées aux travaux.<br><em>Des travaux au résultat.</em></h2></div></div>
+    <article class="project"><div class="project-photos"><figure><img src="https://mon-ass-pref.github.io/bricegaliana/assets/chantier-1/p1.jpg" loading="lazy" alt="Salle de bains avant rénovation, avec baignoire et ancien carrelage" width="1200" height="1600"><figcaption>AVANT</figcaption></figure><figure><img src="https://mon-ass-pref.github.io/bricegaliana/assets/chantier-1/p7.jpg" loading="lazy" alt="La salle de bains après rénovation avec douche et meuble vasque" width="1200" height="1600"><figcaption>APRÈS</figcaption></figure></div><div class="project-details"><span class="eyebrow">SALLE DE BAINS · INTÉRIEUR</span><h3>Une salle de bains<br>pensée pour vous.</h3><p>La baignoire a été remplacée par une douche et l’aménagement repensé pour une salle de bains plus pratique. Un design naturel et des finitions soignées.</p><button class="text-link gallery-open" data-gallery="1">Voir les photos du chantier <span aria-hidden="true">↗</span></button></div></article>
+    <article class="project project-reverse"><div class="project-photos"><figure><img src="https://mon-ass-pref.github.io/bricegaliana/assets/chantier-2/p1.jpg" loading="lazy" alt="Cuisine pendant les travaux avec les cloisons ouvertes" width="1200" height="1600"><figcaption>PENDANT LES TRAVAUX</figcaption></figure><figure><img src="https://mon-ass-pref.github.io/bricegaliana/assets/chantier-2/p10.jpg" loading="lazy" alt="Cuisine après travaux, équipée de meubles en bois clair" width="1200" height="1600"><figcaption>APRÈS</figcaption></figure></div><div class="project-details"><span class="eyebrow">RÉNOVATION CUISINE</span><h3>Une cuisine<br>à vivre, tout simplement.</h3><p>Une fois les installations existantes vérifiées et corrigées, certaines parties du placo ont été reprises pour permettre un nouvel aménagement. Une transformation qui offre aujourd’hui une cuisine plus spacieuse, fonctionnelle et résolument au goût du jour.</p><button class="text-link gallery-open" data-gallery="2">Voir les photos du chantier <span aria-hidden="true">↗</span></button></div></article>
+  </section>
+<dialog class="gallery-dialog" aria-labelledby="gb-gallery-title"><div class="gallery-toolbar"><h2 id="gb-gallery-title">Photos du chantier</h2><button class="gallery-close" aria-label="Fermer la galerie">Fermer ×</button></div><div class="gallery-stage"><button class="gallery-prev" aria-label="Photo précédente">←</button><img class="gallery-image" src="https://mon-ass-pref.github.io/bricegaliana/assets/chantier-1/p1.jpg" alt=""><button class="gallery-next" aria-label="Photo suivante">→</button></div><p class="gallery-counter" aria-live="polite"></p></dialog>
+</div>
+<script>
+(function(){
+  const init=function(){
+    const root=document.getElementById('gb-block-realisations');
+    if(!root || root.dataset.gbReady==='1')return;
+    root.dataset.gbReady='1';
+    root.addEventListener('click',event=>{
+      const link=event.target.closest('a[href]');
+      if(!link||link.target==='_blank'||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey||event.button>0)return;
+      const url=new URL(link.href,location.href);
+      if(url.origin!==location.origin||url.pathname.replace(/\/$/,'')!==location.pathname.replace(/\/$/,'')||!url.hash.startsWith('#gb-'))return;
+      const target=document.getElementById(url.hash.slice(1));if(!target)return;
+      event.preventDefault();event.stopPropagation();
+      const header=document.querySelector('#gb-block-menu .site-header');
+      const offset=header?header.getBoundingClientRect().bottom:0;
+      window.scrollTo({top:target.getBoundingClientRect().top+window.scrollY-offset-8,behavior:'instant'});
+      if(location.hash!==url.hash)history.pushState(null,'',url.hash);
+    });
+const dialog = root.querySelector('.gallery-dialog');
+if (dialog) {
+  const image = dialog.querySelector('.gallery-image');
+  const counter = dialog.querySelector('.gallery-counter');
+  let photos = [], index = 0, opener;
+  const captions = {
+    1: ['Avant rénovation', 'Dépose de la baignoire', 'Préparation de la douche', 'Douche carrelée', 'Meuble vasque', 'Salle de bains rénovée', 'Vue d’ensemble après rénovation'],
+    2: ['Cuisine en travaux', 'Ouverture des cloisons', 'Préparation des cloisons', 'Détail du chantier', 'Détail du chantier', 'Préparation de l’espace cuisine', 'Aménagement en cours', 'Pose de la cuisine', 'Cuisine aménagée', 'Vue d’ensemble de la cuisine', 'Meubles et évier', 'Cuisine terminée']
+  };
+  function show() { image.src = photos[index].src; image.alt = photos[index].alt; counter.textContent = photos[index].alt; }
+  root.querySelectorAll('.gallery-open').forEach(button => button.addEventListener('click', () => {
+    opener = button; const id = Number(button.dataset.gallery);
+    photos = captions[id].map((alt, i) => ({src: `https://mon-ass-pref.github.io/bricegaliana/assets/chantier-${id}/p${i + 1}.jpg`, alt})); index = 0;
+    dialog.querySelector('#gb-gallery-title').textContent = id === 1 ? 'La salle de bains — les étapes' : 'La cuisine — les étapes';
+    show(); dialog.showModal(); document.body.classList.add('gb-gallery-open');
+  }));
+  function step(direction) { index = (index + direction + photos.length) % photos.length; show(); }
+  dialog.querySelector('.gallery-prev').addEventListener('click', () => step(-1));
+  dialog.querySelector('.gallery-next').addEventListener('click', () => step(1));
+  dialog.querySelector('.gallery-close').addEventListener('click', () => dialog.close());
+  dialog.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
+  dialog.addEventListener('close', () => { document.body.classList.remove('gb-gallery-open'); opener?.focus(); });
+  dialog.addEventListener('keydown', event => {
+    if (event.key === 'ArrowRight') { event.preventDefault(); step(1); }
+    if (event.key === 'ArrowLeft') { event.preventDefault(); step(-1); }
+  });
+}
+
+  };
+  init();
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});
+})();
+</script>
