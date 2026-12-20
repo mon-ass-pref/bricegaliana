@@ -1,4 +1,4 @@
-<!-- VERSION 2 : pleine largeur, sans espaces entre les widgets. Remplacer tout le code du widget. -->
+<!-- VERSION 3 : menu agrandi, formulaire integre et ancres immediates. Remplacer tout le code du widget. -->
 <!-- GALIANA BRICE · Prestations · Coller le code entier dans un widget HTML Elementor -->
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;450;500;550;600;650;700&display=swap');
@@ -60,6 +60,7 @@
 
 #gb-block-prestations{width:100%;margin:0;text-align:left}#gb-block-prestations a{box-shadow:none}#gb-block-prestations button{border-radius:0;text-transform:none;letter-spacing:normal}#gb-block-prestations [id]{scroll-margin-top:110px}#gb-block-prestations img{border-radius:0}.elementor-widget-html:has(#gb-block-prestations){margin-block-end:0;--kit-widget-spacing:0px}
 
+html:has(#gb-block-prestations){scroll-behavior:auto!important;scroll-padding-top:0!important}
 body:has(#gb-block-prestations){margin:0!important;padding:0!important}
 :is(#page,#content,#primary,#main,.site,.site-content,.site-main,.content-area,.entry-content,.page-content,.hentry,.entry,.wp-site-blocks,.wp-block-post-content,.elementor):has(#gb-block-prestations){box-sizing:border-box!important;width:100%!important;max-width:none!important;min-width:0!important;margin:0!important;padding:0!important}
 :is(.e-con,.e-con-inner,.elementor-section,.elementor-container,.elementor-column,.elementor-column-wrap,.elementor-widget-wrap,.elementor-widget-html,.elementor-widget-container):has(#gb-block-prestations){box-sizing:border-box!important;width:100%!important;max-width:none!important;min-width:0!important;margin:0!important;padding:0!important;gap:0!important;row-gap:0!important;column-gap:0!important;--container-max-width:100%;--content-width:100%;--widgets-spacing:0px;--widgets-spacing-row:0px;--widgets-spacing-column:0px;--kit-widget-spacing:0px;--gap:0px;--row-gap:0px;--column-gap:0px;--padding-top:0px;--padding-right:0px;--padding-bottom:0px;--padding-left:0px}
@@ -72,12 +73,12 @@ body:has(#gb-block-prestations){margin:0!important;padding:0!important}
 <section class="section services" id="gb-prestations" aria-labelledby="gb-services-title">
     <div class="section-heading"><div><p class="eyebrow">LES PRESTATIONS</p><h2 id="gb-services-title">Vos envies.<br><em>Un nouvel espace.</em></h2></div></div>
     <div class="service-list">
-      <a href="/devis-gratuit/" class="service-row" target="_blank" rel="noopener noreferrer" title="Ouvrir la demande de devis dans un nouvel onglet"><h3>Rénovation</h3><p>Redonnez vie à votre intérieur.</p><span class="round-arrow" aria-hidden="true">↗</span></a>
-      <a href="/devis-gratuit/" class="service-row" target="_blank" rel="noopener noreferrer" title="Ouvrir la demande de devis dans un nouvel onglet"><h3>Transformation</h3><p>Je repense vos espaces pour les adapter à votre quotidien.</p><span class="round-arrow" aria-hidden="true">↗</span></a>
-      <a href="/devis-gratuit/" class="service-row" target="_blank" rel="noopener noreferrer" title="Ouvrir la demande de devis dans un nouvel onglet"><h3>Aménagement</h3><p>J’aménage vos espaces, à l’intérieur comme à l’extérieur.</p><span class="round-arrow" aria-hidden="true">↗</span></a>
-      <a href="/devis-gratuit/" class="service-row" target="_blank" rel="noopener noreferrer" title="Ouvrir la demande de devis dans un nouvel onglet"><h3>Multi-services</h3><p>Je réalise vos travaux de finition et d’entretien.</p><span class="round-arrow" aria-hidden="true">↗</span></a>
+      <a href="/#gb-contact-form" class="service-row"><h3>Rénovation</h3><p>Redonnez vie à votre intérieur.</p><span class="round-arrow" aria-hidden="true">↗</span></a>
+      <a href="/#gb-contact-form" class="service-row"><h3>Transformation</h3><p>Je repense vos espaces pour les adapter à votre quotidien.</p><span class="round-arrow" aria-hidden="true">↗</span></a>
+      <a href="/#gb-contact-form" class="service-row"><h3>Aménagement</h3><p>J’aménage vos espaces, à l’intérieur comme à l’extérieur.</p><span class="round-arrow" aria-hidden="true">↗</span></a>
+      <a href="/#gb-contact-form" class="service-row"><h3>Multi-services</h3><p>Je réalise vos travaux de finition et d’entretien.</p><span class="round-arrow" aria-hidden="true">↗</span></a>
     </div>
-    <p class="service-footnote">Un besoin particulier ? <a href="/devis-gratuit/" target="_blank" rel="noopener noreferrer" title="Ouvrir la demande de devis dans un nouvel onglet">Présentez-moi votre projet <span aria-hidden="true">↗</span></a></p>
+    <p class="service-footnote">Un besoin particulier ? <a href="/#gb-contact-form">Présentez-moi votre projet <span aria-hidden="true">↗</span></a></p>
   </section>
 </div>
 <script>
@@ -90,14 +91,18 @@ body:has(#gb-block-prestations){margin:0!important;padding:0!important}
       const link=event.target.closest('a[href]');
       if(!link||link.target==='_blank'||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey||event.button>0)return;
       const url=new URL(link.href,location.href);
-      if(url.origin!==location.origin||url.pathname.replace(/\/$/,'')!==location.pathname.replace(/\/$/,'')||!url.hash.startsWith('#gb-'))return;
+      if(url.origin!==location.origin||!url.hash.startsWith('#gb-'))return;
       const target=document.getElementById(url.hash.slice(1));if(!target)return;
-      event.preventDefault();event.stopPropagation();
-      const header=document.querySelector('#gb-block-menu .site-header');
+      event.preventDefault();event.stopImmediatePropagation();
+      const menu=document.querySelector('#gb-block-menu');
+      menu?.querySelector('nav')?.classList.remove('is-open');
+      menu?.querySelector('.menu-toggle')?.setAttribute('aria-expanded','false');
+      const header=menu?.querySelector('.site-header');
       const offset=header?header.getBoundingClientRect().bottom:0;
-      window.scrollTo({top:target.getBoundingClientRect().top+window.scrollY-offset-8,behavior:'instant'});
+      window.scrollTo({top:Math.max(0,target.getBoundingClientRect().top+window.scrollY-offset),behavior:'instant'});
+      target.setAttribute('tabindex','-1');target.focus({preventScroll:true});
       if(location.hash!==url.hash)history.pushState(null,'',url.hash);
-    });
+    },true);
 
   };
   init();

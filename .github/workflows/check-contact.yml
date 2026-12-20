@@ -1,0 +1,22 @@
+name: Check Elementor contact form
+on:
+  push:
+    branches: [main]
+    paths: ['elementor/**', '.github/workflows/check-contact.yml']
+  pull_request:
+    paths: ['elementor/**', '.github/workflows/check-contact.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: PHP syntax
+        run: php -l elementor/wordpress/galiana-contact/galiana-contact.php
+      - name: Server behavior with isolated mail recorder
+        run: php elementor/wordpress/tests/contact-test.php
+      - name: Elementor snippets
+        run: node elementor/wordpress/tests/snippets-test.mjs

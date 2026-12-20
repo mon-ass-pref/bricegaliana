@@ -1,4 +1,4 @@
-<!-- VERSION 2 : pleine largeur, sans espaces entre les widgets. Remplacer tout le code du widget. -->
+<!-- VERSION 3 : menu agrandi, formulaire integre et ancres immediates. Remplacer tout le code du widget. -->
 <!-- GALIANA BRICE · Contact · Coller le code entier dans un widget HTML Elementor -->
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;450;500;550;600;650;700&display=swap');
@@ -63,16 +63,72 @@
 
 #gb-block-contact{width:100%;margin:0;text-align:left}#gb-block-contact a{box-shadow:none}#gb-block-contact button{border-radius:0;text-transform:none;letter-spacing:normal}#gb-block-contact [id]{scroll-margin-top:110px}#gb-block-contact img{border-radius:0}.elementor-widget-html:has(#gb-block-contact){margin-block-end:0;--kit-widget-spacing:0px}
 
+html:has(#gb-block-contact){scroll-behavior:auto!important;scroll-padding-top:0!important}
 body:has(#gb-block-contact){margin:0!important;padding:0!important}
 :is(#page,#content,#primary,#main,.site,.site-content,.site-main,.content-area,.entry-content,.page-content,.hentry,.entry,.wp-site-blocks,.wp-block-post-content,.elementor):has(#gb-block-contact){box-sizing:border-box!important;width:100%!important;max-width:none!important;min-width:0!important;margin:0!important;padding:0!important}
 :is(.e-con,.e-con-inner,.elementor-section,.elementor-container,.elementor-column,.elementor-column-wrap,.elementor-widget-wrap,.elementor-widget-html,.elementor-widget-container):has(#gb-block-contact){box-sizing:border-box!important;width:100%!important;max-width:none!important;min-width:0!important;margin:0!important;padding:0!important;gap:0!important;row-gap:0!important;column-gap:0!important;--container-max-width:100%;--content-width:100%;--widgets-spacing:0px;--widgets-spacing-row:0px;--widgets-spacing-column:0px;--kit-widget-spacing:0px;--gap:0px;--row-gap:0px;--column-gap:0px;--padding-top:0px;--padding-right:0px;--padding-bottom:0px;--padding-left:0px}
 .elementor-widget-html:has(#gb-block-contact),.elementor-widget-container:has(#gb-block-contact){display:block!important;align-self:stretch!important;min-height:0!important}
 #gb-block-contact{display:flow-root;box-sizing:border-box!important;width:100%!important;max-width:none!important;min-width:0!important;margin:0!important;padding:0!important}
 #gb-block-contact>:is(header,section,main,footer,.signature-band){box-sizing:border-box!important;width:100%!important;max-width:none!important;margin:0!important}
+#gb-block-contact .contact{grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(35px,6vw,90px);align-items:start}
+#gb-block-contact .contact-details{padding-top:0}
+#gb-block-contact .contact-details>a,#gb-block-contact .contact-details>div{padding:16px 0}
+#gb-block-contact .contact-details strong{font-size:25px}
+#gb-block-contact .contact-form-card{background:var(--gb-paper);border:1px solid var(--gb-border);padding:36px;min-width:0}
+#gb-block-contact .contact-form{margin:0;padding:0}
+#gb-block-contact .contact-form h3,#gb-block-contact .form-success h3{font-size:38px;line-height:1.1;color:var(--gb-wine);margin:0 0 15px}
+#gb-block-contact .form-intro{font-size:12px;color:var(--gb-muted);margin:0 0 25px}
+#gb-block-contact .form-fields{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+#gb-block-contact .form-field{min-width:0}
+#gb-block-contact .form-wide{grid-column:1/-1}
+#gb-block-contact .form-field label{display:block;font:500 13px/1.5 var(--gb-sans);color:var(--gb-ink);margin:0 0 8px}
+#gb-block-contact .form-field input,#gb-block-contact .form-field select,#gb-block-contact .form-field textarea{display:block;width:100%;max-width:100%;min-width:0;box-sizing:border-box;font:400 14px/1.5 var(--gb-sans);color:var(--gb-ink);background:var(--gb-paper);border:1px solid var(--gb-border);border-radius:0;padding:11px 12px;margin:0;box-shadow:none}
+#gb-block-contact .form-field input,#gb-block-contact .form-field select{min-height:46px}
+#gb-block-contact .form-field textarea{min-height:140px;resize:vertical}
+#gb-block-contact .form-field input:focus,#gb-block-contact .form-field select:focus,#gb-block-contact .form-field textarea:focus{outline:2px solid var(--gb-gold);outline-offset:2px;border-color:var(--gb-gold)}
+#gb-block-contact .form-field textarea::placeholder{color:var(--gb-muted);opacity:1}
+#gb-block-contact .form-privacy{font-size:11px;line-height:1.7;color:var(--gb-muted);margin:22px 0}
+#gb-block-contact .form-submit{font-size:15px!important;padding:10px 24px;min-height:42px}
+#gb-block-contact .form-submit:disabled{opacity:.65;cursor:wait}
+#gb-block-contact .form-error{font-size:13px;line-height:1.6;border-left:3px solid var(--gb-wine);padding-left:12px;margin-top:18px;color:var(--gb-wine)}
+#gb-block-contact .form-honey{position:absolute!important;left:-10000px!important;width:1px!important;height:1px!important;overflow:hidden!important}
+#gb-block-contact .form-success{text-align:center;padding:35px 5px;outline:none}
+#gb-block-contact .success-mark{display:grid;place-items:center;width:60px;height:60px;margin:0 auto 25px;border:1px solid var(--gb-gold);border-radius:50%;font-size:30px;color:var(--gb-wine)}
+#gb-block-contact .form-success p{font-size:15px;color:var(--gb-muted);line-height:1.9}
+@media(max-width:850px){#gb-block-contact .contact{grid-template-columns:minmax(0,1fr);display:grid;gap:40px}#gb-block-contact .contact-details{margin-top:0}#gb-block-contact .contact-form-card{padding:28px}}
+@media(max-width:500px){#gb-block-contact .contact-form-card{padding:23px 18px}#gb-block-contact .form-fields{grid-template-columns:minmax(0,1fr);gap:18px}#gb-block-contact .form-wide{grid-column:auto}#gb-block-contact .form-field input,#gb-block-contact .form-field select,#gb-block-contact .form-field textarea{font-size:16px}#gb-block-contact .form-submit{width:100%}#gb-block-contact .contact-form h3,#gb-block-contact .form-success h3{font-size:34px}}
 
 </style>
 <div class="gb-elementor" id="gb-block-contact">
-<section class="section contact" id="gb-contact" aria-labelledby="gb-contact-title"><div><p class="eyebrow">CONTACT</p><h2 id="gb-contact-title">Et si on réinventait<br><em>votre espace ?</em></h2><p>Décrivez votre projet en quelques mots.<br>La demande de devis est gratuite.</p><a class="button" href="/devis-gratuit/" target="_blank" rel="noopener noreferrer" title="Ouvrir la demande de devis dans un nouvel onglet">Demander mon devis gratuit <span aria-hidden="true">↗</span></a></div><div class="contact-details"><a href="tel:+33621102676"><span>TÉLÉPHONE</span><strong>06 21 10 26 76</strong></a><a href="mailto:contact@galiana.fr"><span>E-MAIL</span><strong>contact@galiana.fr</strong></a><div><span>ZONE D’INTERVENTION</span><strong>Aude · Hérault · Pyrénées-Orientales</strong><p>Entreprise située à Coursan (11110)</p></div><div class="social-block"><span>RETROUVEZ-MOI AUSSI SUR</span><div class="social-links" role="group" aria-label="Réseaux sociaux"><a class="social-icon" href="https://www.facebook.com/profile.php?id=61584742170084" target="_blank" rel="noopener noreferrer" aria-label="Facebook de Galiana Brice Rénovation"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13.6 22v-8.8h3l.5-3.4h-3.5V7.6c0-1 .3-1.7 1.8-1.7h1.9v-3A23 23 0 0 0 14.5 3c-2.8 0-4.7 1.7-4.7 4.8v2H7v3.4h2.8V22z"/></svg></a><span class="social-icon social-pending" role="img" aria-label="LinkedIn — lien à venir" title="LinkedIn — lien à venir"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5.4 8.2H2.2V22h3.2zM3.8 2a1.9 1.9 0 1 0 0 3.8 1.9 1.9 0 0 0 0-3.8M22 13.9c0-3.7-2-5.5-4.7-5.5a4 4 0 0 0-3.6 2V8.2h-3.2V22h3.2v-7.5c0-2 .4-3.2 2.2-3.2s2 1.5 2 3.3V22H22z"/></svg></span><span class="social-icon social-pending" role="img" aria-label="Instagram — lien à venir" title="Instagram — lien à venir"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.3" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.7" cy="6.5" r="1.1"/></svg></span></div></div></div></section>
+<section class="section contact" id="gb-contact" aria-labelledby="gb-contact-title">
+  <div class="contact-intro">
+    <p class="eyebrow">CONTACT · DEVIS GRATUIT</p>
+    <h2 id="gb-contact-title">Et si on réinventait<br><em>votre espace ?</em></h2>
+    <p>Décrivez votre projet en quelques mots.<br>Je vous recontacte pour en parler et préparer votre devis gratuit.</p>
+    <div class="contact-details"><a href="tel:+33621102676"><span>TÉLÉPHONE</span><strong>06 21 10 26 76</strong></a><a href="mailto:contact@galianab.fr"><span>E-MAIL</span><strong>contact@galianab.fr</strong></a><div><span>ZONE D’INTERVENTION</span><strong>Aude · Hérault · Pyrénées-Orientales</strong><p>Entreprise située à Coursan (11110)</p></div><div class="social-block"><span>RETROUVEZ-MOI AUSSI SUR</span><div class="social-links" role="group" aria-label="Réseaux sociaux"><a class="social-icon" href="https://www.facebook.com/profile.php?id=61584742170084" target="_blank" rel="noopener noreferrer" aria-label="Facebook de Galiana Brice Rénovation"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13.6 22v-8.8h3l.5-3.4h-3.5V7.6c0-1 .3-1.7 1.8-1.7h1.9v-3A23 23 0 0 0 14.5 3c-2.8 0-4.7 1.7-4.7 4.8v2H7v3.4h2.8V22z"/></svg></a><span class="social-icon social-pending" role="img" aria-label="LinkedIn — lien à venir" title="LinkedIn — lien à venir"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5.4 8.2H2.2V22h3.2zM3.8 2a1.9 1.9 0 1 0 0 3.8 1.9 1.9 0 0 0 0-3.8M22 13.9c0-3.7-2-5.5-4.7-5.5a4 4 0 0 0-3.6 2V8.2h-3.2V22h3.2v-7.5c0-2 .4-3.2 2.2-3.2s2 1.5 2 3.3V22H22z"/></svg></span><span class="social-icon social-pending" role="img" aria-label="Instagram — lien à venir" title="Instagram — lien à venir"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.3" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.7" cy="6.5" r="1.1"/></svg></span></div></div></div>
+  </div>
+  <div class="contact-form-card">
+    <form id="gb-contact-form" class="contact-form" method="post" aria-labelledby="gb-form-title">
+      <h3 id="gb-form-title">Parlons de votre projet.</h3>
+      <p class="form-intro">Les champs marqués d’un * sont obligatoires.</p>
+      <div class="form-fields">
+        <div class="form-field"><label for="gb-contact-name">Votre nom *</label><input id="gb-contact-name" name="name" autocomplete="name" required minlength="2" maxlength="100"></div>
+        <div class="form-field"><label for="gb-contact-email">Votre e-mail *</label><input id="gb-contact-email" name="email" type="email" autocomplete="email" required maxlength="254"></div>
+        <div class="form-field"><label for="gb-contact-phone">Votre téléphone</label><input id="gb-contact-phone" name="phone" type="tel" autocomplete="tel" maxlength="30"></div>
+        <div class="form-field"><label for="gb-contact-city">Ville du chantier *</label><input id="gb-contact-city" name="city" autocomplete="address-level2" required maxlength="100"></div>
+        <div class="form-field form-wide"><label for="gb-contact-project">Votre projet concerne *</label><select id="gb-contact-project" name="project" required><option value="">Sélectionnez un type de projet</option><option>Salle de bains</option><option>Cuisine</option><option>Rénovation complète</option><option>Aménagement extérieur</option><option>Travaux de finition</option><option>Autre projet</option></select></div>
+        <div class="form-field form-wide"><label for="gb-contact-message">Décrivez votre projet *</label><textarea id="gb-contact-message" name="message" required minlength="10" maxlength="5000" rows="5" placeholder="Les travaux souhaités, la pièce concernée, vos envies…"></textarea></div>
+      </div>
+      <div class="form-honey" aria-hidden="true"><label for="gb-contact-website">Ne pas remplir ce champ</label><input id="gb-contact-website" name="website" tabindex="-1" autocomplete="off"></div>
+      <p class="form-privacy">Vos coordonnées servent uniquement à traiter votre demande et à vous recontacter.</p>
+      <button class="button form-submit" type="submit" disabled>Envoyer ma demande</button>
+      <p id="gb-form-error" class="form-error" role="alert" hidden></p>
+    </form>
+    <div id="gb-form-success" class="form-success" role="status" tabindex="-1" hidden><span class="success-mark" aria-hidden="true">✓</span><h3>Merci pour votre demande.</h3><p>Votre demande a bien été envoyée.<br>Je vous recontacterai prochainement.</p></div>
+    <noscript><p>Pour me joindre, appelez le <a href="tel:+33621102676">06 21 10 26 76</a> ou écrivez à <a href="mailto:contact@galianab.fr">contact@galianab.fr</a>.</p></noscript>
+  </div>
+</section>
+
 </div>
 <script>
 (function(){
@@ -84,14 +140,68 @@ body:has(#gb-block-contact){margin:0!important;padding:0!important}
       const link=event.target.closest('a[href]');
       if(!link||link.target==='_blank'||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey||event.button>0)return;
       const url=new URL(link.href,location.href);
-      if(url.origin!==location.origin||url.pathname.replace(/\/$/,'')!==location.pathname.replace(/\/$/,'')||!url.hash.startsWith('#gb-'))return;
+      if(url.origin!==location.origin||!url.hash.startsWith('#gb-'))return;
       const target=document.getElementById(url.hash.slice(1));if(!target)return;
-      event.preventDefault();event.stopPropagation();
-      const header=document.querySelector('#gb-block-menu .site-header');
+      event.preventDefault();event.stopImmediatePropagation();
+      const menu=document.querySelector('#gb-block-menu');
+      menu?.querySelector('nav')?.classList.remove('is-open');
+      menu?.querySelector('.menu-toggle')?.setAttribute('aria-expanded','false');
+      const header=menu?.querySelector('.site-header');
       const offset=header?header.getBoundingClientRect().bottom:0;
-      window.scrollTo({top:target.getBoundingClientRect().top+window.scrollY-offset-8,behavior:'instant'});
+      window.scrollTo({top:Math.max(0,target.getBoundingClientRect().top+window.scrollY-offset),behavior:'instant'});
+      target.setAttribute('tabindex','-1');target.focus({preventScroll:true});
       if(location.hash!==url.hash)history.pushState(null,'',url.hash);
-    });
+    },true);
+  const form=root.querySelector('#gb-contact-form');
+  const submit=form.querySelector('button[type="submit"]');
+  const error=root.querySelector('#gb-form-error');
+  const success=root.querySelector('#gb-form-success');
+  let busy=false;
+  let tokenPromise;
+  let requestId;
+  submit.disabled=false;
+  async function request(url,options){
+    const controller=new AbortController();const timeout=setTimeout(()=>controller.abort(),20000);
+    try{return await fetch(url,{...options,signal:controller.signal})}
+    catch{throw new Error('L’envoi n’a pas pu être confirmé. Veuillez réessayer ou me contacter au 06 21 10 26 76.')}
+    finally{clearTimeout(timeout)}
+  }
+  const config=()=>window.GALIANA_CONTACT;
+  async function getToken(refresh=false){
+    if(refresh)tokenPromise=null;
+    if(!tokenPromise){
+      const settings=config();
+      if(!settings?.tokenUrl||!settings?.submitUrl)throw new Error('Le formulaire est momentanément indisponible. Vous pouvez me joindre au 06 21 10 26 76 ou à contact@galianab.fr.');
+      const tokenUrl=new URL(settings.tokenUrl,location.href),submitUrl=new URL(settings.submitUrl,location.href);
+      if(tokenUrl.origin!==location.origin||submitUrl.origin!==location.origin)throw new Error('Le formulaire est momentanément indisponible. Contactez-moi par téléphone ou par e-mail.');
+      tokenPromise=request(tokenUrl,{credentials:'same-origin',cache:'no-store',headers:{Accept:'application/json'}}).then(async response=>{
+        const data=await response.json();
+        if(!response.ok||!data.nonce||!data.issued)throw new Error('Le formulaire est momentanément indisponible. Contactez-moi par téléphone ou par e-mail.');
+        return data;
+      }).catch(e=>{tokenPromise=null;throw e});
+    }
+    return tokenPromise;
+  }
+  if(config())getToken().catch(()=>{});
+  form.addEventListener('submit',async event=>{
+    event.preventDefault();
+    if(busy||!form.reportValidity())return;
+    busy=true;submit.disabled=true;submit.textContent='Envoi en cours…';error.hidden=true;
+    try{
+      const token=await getToken();
+      requestId=requestId||(window.crypto?.randomUUID?.()||Date.now()+'-'+Math.random().toString(16).slice(2));
+      const fields=Object.fromEntries(new FormData(form).entries());
+      const response=await request(config().submitUrl,{method:'POST',credentials:'same-origin',cache:'no-store',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({...fields,nonce:token.nonce,issued:token.issued,request_id:requestId})});
+      let data;try{data=await response.json()}catch{throw new Error('L’envoi n’a pas pu être confirmé. Veuillez me contacter par téléphone ou par e-mail.');}
+      if(!response.ok||data.success!==true){
+        if(data.code==='gbr_expired')getToken(true).catch(()=>{});
+        throw new Error(data.message||'La demande n’a pas pu être envoyée. Réessayez ou contactez-moi directement.');
+      }
+      form.hidden=true;success.hidden=false;success.focus({preventScroll:true});
+    }catch(e){
+      error.textContent=e.message||'La demande n’a pas pu être envoyée. Contactez-moi par téléphone ou par e-mail.';error.hidden=false;
+    }finally{busy=false;submit.disabled=false;submit.textContent='Envoyer ma demande'}
+  });
 
   };
   init();

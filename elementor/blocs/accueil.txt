@@ -1,4 +1,4 @@
-<!-- VERSION 2 : pleine largeur, sans espaces entre les widgets. Remplacer tout le code du widget. -->
+<!-- VERSION 3 : menu agrandi, formulaire integre et ancres immediates. Remplacer tout le code du widget. -->
 <!-- GALIANA BRICE · Accueil · grande bannière · Coller le code entier dans un widget HTML Elementor -->
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;450;500;550;600;650;700&display=swap');
@@ -105,6 +105,7 @@
 
 #gb-block-accueil{width:100%;margin:0;text-align:left}#gb-block-accueil a{box-shadow:none}#gb-block-accueil button{border-radius:0;text-transform:none;letter-spacing:normal}#gb-block-accueil [id]{scroll-margin-top:110px}#gb-block-accueil img{border-radius:0}.elementor-widget-html:has(#gb-block-accueil){margin-block-end:0;--kit-widget-spacing:0px}
 
+html:has(#gb-block-accueil){scroll-behavior:auto!important;scroll-padding-top:0!important}
 body:has(#gb-block-accueil){margin:0!important;padding:0!important}
 :is(#page,#content,#primary,#main,.site,.site-content,.site-main,.content-area,.entry-content,.page-content,.hentry,.entry,.wp-site-blocks,.wp-block-post-content,.elementor):has(#gb-block-accueil){box-sizing:border-box!important;width:100%!important;max-width:none!important;min-width:0!important;margin:0!important;padding:0!important}
 :is(.e-con,.e-con-inner,.elementor-section,.elementor-container,.elementor-column,.elementor-column-wrap,.elementor-widget-wrap,.elementor-widget-html,.elementor-widget-container):has(#gb-block-accueil){box-sizing:border-box!important;width:100%!important;max-width:none!important;min-width:0!important;margin:0!important;padding:0!important;gap:0!important;row-gap:0!important;column-gap:0!important;--container-max-width:100%;--content-width:100%;--widgets-spacing:0px;--widgets-spacing-row:0px;--widgets-spacing-column:0px;--kit-widget-spacing:0px;--gap:0px;--row-gap:0px;--column-gap:0px;--padding-top:0px;--padding-right:0px;--padding-bottom:0px;--padding-left:0px}
@@ -118,7 +119,7 @@ body:has(#gb-block-accueil){margin:0!important;padding:0!important}
     <div class="hero-copy"><p class="eyebrow">VOTRE ARTISAN EN RÉNOVATION À COURSAN</p>
       <h1 id="gb-hero-title">Parce que le <em>avant</em><br>mérite un <em class="after">après.</em></h1>
       <p class="hero-description">Une pièce à repenser, un intérieur à rénover ou un extérieur à aménager : je donne forme à vos projets.</p>
-      <div class="hero-actions"><a class="button" href="/devis-gratuit/" target="_blank" rel="noopener noreferrer" title="Ouvrir la demande de devis dans un nouvel onglet">Parlons de votre projet <span aria-hidden="true">↗</span></a><a class="text-link" href="/#gb-realisations">Découvrir les réalisations <span aria-hidden="true">↓</span></a></div>
+      <div class="hero-actions"><a class="button" href="/#gb-contact-form">Parlons de votre projet <span aria-hidden="true">↗</span></a><a class="text-link" href="/#gb-realisations">Découvrir les réalisations <span aria-hidden="true">↓</span></a></div>
       <div class="hero-location"><span class="location-icon" aria-hidden="true">⌖</span><p>Aude - Hérault - Pyrénées-Orientales</p></div>
     </div>
     <div class="hero-visual"><img class="hero-photo" src="https://mon-ass-pref.github.io/bricegaliana/assets/chantier-1/p7.jpg" alt="Salle de bains rénovée par Brice Galiana : douche vitrée, carrelage beige et meuble vasque en bois" width="1200" height="1600" fetchpriority="high"><span class="photo-vertical">UNE DE MES RÉALISATIONS</span><div class="photo-caption"><span>RÉALISATION</span><p>Votre salle de bains<br><em>qui retrouve tout son éclat.</em></p><a href="/#gb-realisations" aria-label="Découvrir la rénovation de la salle de bains">↗</a></div><div class="corner-note"><span>GB</span> Le goût du<br>travail bien fait.</div></div>
@@ -134,14 +135,18 @@ body:has(#gb-block-accueil){margin:0!important;padding:0!important}
       const link=event.target.closest('a[href]');
       if(!link||link.target==='_blank'||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey||event.button>0)return;
       const url=new URL(link.href,location.href);
-      if(url.origin!==location.origin||url.pathname.replace(/\/$/,'')!==location.pathname.replace(/\/$/,'')||!url.hash.startsWith('#gb-'))return;
+      if(url.origin!==location.origin||!url.hash.startsWith('#gb-'))return;
       const target=document.getElementById(url.hash.slice(1));if(!target)return;
-      event.preventDefault();event.stopPropagation();
-      const header=document.querySelector('#gb-block-menu .site-header');
+      event.preventDefault();event.stopImmediatePropagation();
+      const menu=document.querySelector('#gb-block-menu');
+      menu?.querySelector('nav')?.classList.remove('is-open');
+      menu?.querySelector('.menu-toggle')?.setAttribute('aria-expanded','false');
+      const header=menu?.querySelector('.site-header');
       const offset=header?header.getBoundingClientRect().bottom:0;
-      window.scrollTo({top:target.getBoundingClientRect().top+window.scrollY-offset-8,behavior:'instant'});
+      window.scrollTo({top:Math.max(0,target.getBoundingClientRect().top+window.scrollY-offset),behavior:'instant'});
+      target.setAttribute('tabindex','-1');target.focus({preventScroll:true});
       if(location.hash!==url.hash)history.pushState(null,'',url.hash);
-    });
+    },true);
 
   };
   init();

@@ -1,47 +1,41 @@
-# Blocs Galiana Brice pour Elementor
+# Blocs Galiana Brice pour Elementor — Version 3
 
-La page `elementor/` fournit un bouton **Copier le code** pour chaque bloc. Chaque code contient son HTML, ses styles et, si nécessaire, ses scripts. Aucun bloc commun de CSS n’est à ajouter ailleurs.
+## Les huit blocs
 
-## Installation sur la page d’accueil
+Menu → Accueil → Bandeau des activités → Prestations → Réalisations → À propos → Contact → Pied de page.
 
-1. Ouvrir la page d’accueil avec Elementor.
-2. Choisir la mise en page **Elementor Canvas** pour utiliser le menu et le pied de page fournis. Pour conserver le menu et le pied de page du thème, ne pas copier ces deux blocs.
-3. Créer un conteneur pleine largeur, avec marges, padding et espacement entre widgets à zéro.
-4. Ajouter un widget **HTML** pour chaque bloc. Copier le code entier depuis la page de copie et le coller dans le widget.
-5. Enregistrer et vérifier le résultat dans un nouvel onglet du navigateur, sur la page publiée.
+Chaque code comprend son HTML, ses styles et ses interactions. Ouvrir la page `elementor/`, cliquer sur Copier le code et remplacer intégralement le contenu du widget HTML correspondant dans Elementor. Ne pas coller le nouveau code à la suite de l’ancien. Utiliser Elementor Canvas pour reprendre notre menu et notre pied de page.
 
-Ordre : En-tête et menu → Accueil → Bandeau des activités → Prestations → Réalisations → À propos → Contact → Pied de page.
+Les codes éliminent les marges, padding et espacements externes des conteneurs WordPress/Elementor qui entourent les blocs. Les espacements internes du design sont conservés.
 
-Les codes sont également conservés dans le dossier `elementor/blocs/`, au format texte brut. Chaque fichier peut être ouvert dans GitHub ou téléchargé depuis la page de copie.
+Le menu est agrandi. Tous les boutons Devis gratuit conduisent au formulaire du bloc Contact, sur la page d’accueil. Il n’y a plus de page séparée ni de Google Form à configurer pour ce parcours.
 
-## Page Devis gratuit
+Les ancres utilisent un saut immédiat, sans défilement animé, y compris si Elementor ajoute son propre comportement. Les liens externes, téléphoniques et e-mail conservent leur fonction normale.
 
-Créer une autre page WordPress, intitulée **Devis gratuit**, avec le slug `devis-gratuit`. Ajouter son bloc HTML depuis la même page de copie. Le menu et le pied de page peuvent être repris aussi, s’ils ne sont pas déjà fournis par le thème.
+## Activer le formulaire
 
-Les boutons de la page d’accueil ouvrent `/devis-gratuit/` dans un nouvel onglet. Si l’adresse choisie est différente, la renseigner dans les réglages de la page de copie avant de recopier les blocs concernés.
+1. Télécharger `wordpress/galiana-contact.zip` depuis la page de copie.
+2. Dans WordPress : Extensions → Ajouter une extension → Téléverser une extension. Sélectionner le ZIP, installer, puis activer **Galiana — Formulaire de contact**.
+3. Configurer l’envoi WordPress avec la boîte IONOS **contact@galianab.fr**, par exemple dans FluentSMTP. Ne jamais coller le mot de passe de la boîte dans les codes HTML.
+4. Remplacer le bloc Contact dans Elementor par sa version 3.
+5. Faire une demande d’essai depuis la page publique et vérifier la réception chez Brice. Vérifier également que Répondre vise l’e-mail du client test.
 
-Le lien public du Google Form peut être renseigné au même endroit. En l’absence de lien, le bouton d’ouverture du formulaire reste désactivé et l’explique clairement.
+Le formulaire demande le nom, l’e-mail, le téléphone (facultatif), la ville du chantier, le type de projet et la description.
 
-## Photos
+Brice reçoit un récapitulatif à **contact@galianab.fr**. Le Reply-To contient l’adresse validée du client. Aucun mail automatique n’est envoyé au client : après acceptation de l’envoi par WordPress, il voit uniquement la confirmation sur le site. En cas d’erreur, les champs sont conservés et aucune confirmation de succès n’est affichée.
 
-Les photos et le logo utilisent des URL absolues sur la maquette GitHub pour fonctionner dès le collage. Il faut conserver ce dépôt public tant que ces adresses sont utilisées. Pour le site final, les images pourront être transférées dans la médiathèque WordPress puis leurs adresses remplacées dans les blocs.
+Le formulaire visible sur l’aperçu GitHub ne transmet aucun mail. L’extension doit être active sur WordPress pour transmettre les demandes. Un retour positif de WordPress ne prouve pas à lui seul la livraison en boîte : l’essai de réception avec la configuration SMTP finale est nécessaire.
 
-## Styles et interactions
+Les mentions légales et la politique de confidentialité restent à compléter pour le site final.
 
-Les règles CSS sont limitées à l’identifiant propre à chaque bloc pour éviter de modifier les autres éléments du thème. Ne pas dupliquer le même bloc deux fois sur une seule page sans adapter ses identifiants.
+## Photos et maintenance
 
-Le menu mobile, les galeries, les fenêtres légales et l’ouverture du formulaire sont inclus dans leurs blocs respectifs. Le menu fourni est fixe en haut de page. Les ancres ont des identifiants `gb-…` et gardent un accès immédiat.
+Les photos et le logo utilisent les adresses de la maquette GitHub. Garder le dépôt public tant que ces adresses sont utilisées. Ils pourront être transférés ensuite dans la médiathèque WordPress.
 
-Les fenêtres légales restent des emplacements à compléter. Le bloc exporté pour WordPress n’affirme pas que le site WordPress est sans traceurs et n’ajoute pas une seconde bannière cookies : le lien Cookies ouvre une rubrique à compléter selon les services installés.
+Ne pas dupliquer le même bloc deux fois sur une seule page sans adapter ses identifiants. Contrôler le résultat publié sur ordinateur et téléphone après collage.
 
-## Vérification
+## Sources techniques
 
-Le code reprend la version validée de la maquette. Les fichiers peuvent être vérifiés automatiquement, mais l’affichage final dépend aussi des réglages Elementor, du thème et des extensions WordPress. Contrôler la page publiée sur ordinateur et téléphone après collage.
-
-Documentation Elementor : https://elementor.com/help/edit-html-elementor/
-
-## Mise à jour pleine largeur — Version 2
-
-Les neuf codes incluent une correction des conteneurs WordPress et Elementor qui les entourent : largeur maximale supprimée, marges et padding externes à zéro, aucun espace entre les widgets. Les espacements internes du design sont conservés. Le menu est fixé sur toute la largeur du navigateur. Les règles visent uniquement les conteneurs contenant un bloc Galiana.
-
-Pour une page déjà construite : recharger la page de copie, recopier chaque bloc et remplacer intégralement le contenu de son widget HTML. Enregistrer, puis contrôler la page dans un nouvel onglet. Il ne faut pas ajouter le nouveau code à la suite de l’ancien ni créer des doublons de widgets.
+- https://elementor.com/help/html-widget/
+- https://developer.wordpress.org/reference/functions/wp_mail/
+- https://developer.wordpress.org/rest-api/extending-the-rest-api/adding-custom-endpoints/

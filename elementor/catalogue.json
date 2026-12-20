@@ -39,19 +39,12 @@
     "id": "contact",
     "title": "Contact",
     "file": "contact.txt",
-    "note": "Téléphone, e-mail, départements et réseaux sociaux."
+    "note": "Formulaire de devis intégré, téléphone, e-mail et réseaux sociaux."
   },
   {
     "id": "footer",
     "title": "Pied de page",
     "file": "pied-de-page.txt",
     "note": "SIRET, crédit K. Lopez et fenêtres légales à compléter."
-  },
-  {
-    "id": "devis",
-    "title": "Page Devis gratuit",
-    "file": "devis-gratuit.txt",
-    "note": "À coller sur une autre page WordPress, intitulée Devis gratuit.",
-    "bonus": true
   }
 ]
