@@ -1,6 +1,8 @@
-# Blocs Galiana Brice pour Elementor — Version 4
+# Blocs Galiana Brice pour Elementor — Version 5
 
-Depuis la version 3, remplacer uniquement le widget HTML **Prestations**. Chaque ligne se déplie au clic ou au clavier. Le lien en bas mène au formulaire. Pour ajuster les petits titres de toute la page, chercher `--gb-eyebrow-font-size:12px!important` dans Prestations et modifier uniquement `12px`.
+Pour utiliser le fond bordeaux et les textes contrastés, remplacer uniquement le contenu du widget HTML **Réalisations**. Les deux galeries sont incluses.
+
+Pour ajouter les prestations dépliables de la version 4, remplacer uniquement le widget HTML **Prestations**. Chaque ligne se déplie au clic ou au clavier. Le lien en bas mène au formulaire. Pour ajuster les petits titres de toute la page, chercher `--gb-eyebrow-font-size:12px!important` dans Prestations et modifier uniquement `12px`.
 
 ## Les huit blocs
 
