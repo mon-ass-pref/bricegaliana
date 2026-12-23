@@ -1,4 +1,4 @@
-<!-- VERSION 3 : menu agrandi, formulaire integre et ancres immediates. Remplacer tout le code du widget. -->
+<!-- VERSION 6 : À propos sur fond crème -->
 <!-- GALIANA BRICE · À propos · Coller le code entier dans un widget HTML Elementor -->
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;450;500;550;600;650;700&display=swap');
@@ -22,17 +22,17 @@
 #gb-block-apropos .eyebrow{font-size:10px;letter-spacing:2.1px;font-weight:600;line-height:1.7;color:var(--gb-wine)}
 #gb-block-apropos h1{font-size:clamp(52px,5.6vw,90px);letter-spacing:-2.7px;color:var(--gb-wine)}
 #gb-block-apropos h2{font-size:clamp(42px,4vw,62px);letter-spacing:-1.4px;color:var(--gb-wine)}
-#gb-block-apropos .about{display:grid;grid-template-columns:1fr 1.06fr;background:var(--gb-wine);color:var(--gb-cream)}
+#gb-block-apropos .about{display:grid;grid-template-columns:1fr 1.06fr;background:var(--gb-cream);color:var(--gb-wine)}
 #gb-block-apropos .about-image{position:relative;min-height:650px}
 #gb-block-apropos .about-image>img{width:100%;height:100%;position:absolute;object-fit:cover}
 #gb-block-apropos .image-label{position:absolute;bottom:25px;left:30px;background:var(--gb-paper);color:var(--gb-wine);font-size:9px;letter-spacing:1.5px;padding:12px 16px}
 #gb-block-apropos .about-copy{padding:80px 13%}
-#gb-block-apropos .about-copy .eyebrow{color:#d1ba94}
-#gb-block-apropos .about-copy h2{color:var(--gb-cream);margin:20px 0 27px;font-size:59px}
-#gb-block-apropos .about-copy>p:not(.eyebrow){font-size:13px;line-height:1.95;color:#e0cdca;max-width:370px;margin-bottom:15px}
-#gb-block-apropos .button-gold{background:var(--gb-gold);border-color:var(--gb-gold);color:var(--gb-wine-dark);margin-top:12px}
-#gb-block-apropos .button-gold:hover{background:#cab58f}
-#gb-block-apropos .about-signature{font-family:'Allura',cursive;font-size:46px;font-style:normal;margin-top:33px;line-height:1}
+#gb-block-apropos .about-copy .eyebrow{color:var(--gb-wine)}
+#gb-block-apropos .about-copy h2{color:var(--gb-wine);margin:20px 0 27px;font-size:59px}
+#gb-block-apropos .about-copy>p:not(.eyebrow){font-size:15px;line-height:1.8;color:#51433d;max-width:46ch;margin-bottom:15px}
+#gb-block-apropos .button-gold{margin-top:12px;min-height:42px}
+#gb-block-apropos .button-gold>span{color:#efcf97}
+#gb-block-apropos .about-signature{color:var(--gb-wine);font-family:'Allura',cursive;font-size:46px;font-style:normal;margin-top:33px;line-height:1}
 #gb-block-apropos .about-signature span{display:block;font-family:var(--gb-sans);font-size:8px;font-style:normal;letter-spacing:3px;margin-top:10px;color:var(--gb-gold)}
 @media(max-width:1150px){#gb-block-apropos .about-copy{padding:65px 10%}
 #gb-block-apropos .about-copy h2{font-size:49px}
@@ -40,7 +40,7 @@
 @media(max-width:1050px){#gb-block-apropos .about-image{min-height:590px}
 #gb-block-apropos .about-copy{padding:60px 10%}
 #gb-block-apropos .about-copy h2{font-size:43px}
-#gb-block-apropos .about-copy>p:not(.eyebrow){font-size:12px}
+#gb-block-apropos .about-copy>p:not(.eyebrow){font-size:14px}
 #gb-block-apropos .about-copy .button{font-size:11px;gap:18px;padding:7px 18px}
 #gb-block-apropos .image-label{font-size:7px;left:15px}
 }
@@ -50,14 +50,14 @@
 #gb-block-apropos .about-image>img{object-position:50% 57%}
 #gb-block-apropos .image-label{font-size:8px;bottom:20px;left:6%}
 #gb-block-apropos .about-copy{padding:48px 6%}
-#gb-block-apropos .about-copy h2{font-size:52px}
-#gb-block-apropos .about-copy>p:not(.eyebrow){max-width:100%;font-size:13px}
+#gb-block-apropos .about-copy h2{font-size:clamp(35px,10vw,52px)}
+#gb-block-apropos .about-copy>p:not(.eyebrow){max-width:100%;font-size:15px}
 #gb-block-apropos .about-copy .button{font-size:12px}
 #gb-block-apropos .about-signature{margin-top:28px}
 }
 @media(prefers-reduced-motion:reduce){#gb-block-apropos,#gb-block-apropos *{transition:none!important}
 }
-#gb-block-apropos{--gb-eyebrow-font-size:10px}
+#gb-block-apropos{--gb-eyebrow-font-size:12px}
 #gb-block-apropos .eyebrow{font-size:var(--gb-eyebrow-font-size);letter-spacing:1.8px;line-height:1.7;font-weight:600}
 #gb-block-apropos .about-image>img{object-position:center 42%}
 @media(max-width:650px){#gb-block-apropos .about-image>img{object-position:center 30%}

@@ -1,4 +1,6 @@
-# Blocs Galiana Brice pour Elementor — Version 5
+# Blocs Galiana Brice pour Elementor — Version 6
+
+Pour la nouvelle alternance crème et bordeaux, remplacer uniquement les widgets **À propos** et **Contact**. Les réglages SMTP et l’extension du formulaire restent identiques.
 
 Pour utiliser le fond bordeaux et les textes contrastés, remplacer uniquement le contenu du widget HTML **Réalisations**. Les deux galeries sont incluses.
 

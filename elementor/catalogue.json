@@ -33,13 +33,13 @@
     "id": "apropos",
     "title": "À propos",
     "file": "a-propos.txt",
-    "note": "La photo de Brice et sa présentation."
+    "note": "Version 6 · Fond crème, titre et signature bordeaux, photo de Brice."
   },
   {
     "id": "contact",
     "title": "Contact",
     "file": "contact.txt",
-    "note": "Formulaire de devis intégré, téléphone, e-mail et réseaux sociaux."
+    "note": "Version 6 · Fond bordeaux, champs ivoire et bouton doré. Même formulaire et même extension."
   },
   {
     "id": "footer",
