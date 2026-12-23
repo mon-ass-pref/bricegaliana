@@ -1,4 +1,4 @@
-<!-- VERSION 7 · Galiana Brice • Remplacer uniquement le contenu du widget HTML Accueil, sous le menu. -->
+<!-- VERSION 8 · Galiana Brice • Remplacer uniquement le contenu du widget HTML Accueil, sous le menu. -->
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=DM+Sans:wght@400;500;600;700&display=swap');
 html:has(#gb-block-accueil){margin-block-end:0;--kit-widget-spacing:0px}
@@ -19,18 +19,19 @@ body:has(#gb-block-accueil.gb-sommet) #gb-block-menu .site-header nav .button-sm
 body:has(#gb-block-accueil.gb-sommet) #gb-block-menu .site-header nav .button-small:hover{background:#efd198;border-color:#efd198}
 :is(.e-con,.e-con-inner,.elementor-widget-html,.elementor-widget-container):has(#gb-block-accueil){width:100%!important;max-width:none!important;margin:0!important;padding:0!important;gap:0!important}
 #gb-block-accueil,#gb-block-accueil *{box-sizing:border-box}
-#gb-block-accueil{--bord:clamp(28px,6.6vw,165px);--or:#f3d19a;--vin:#651e20;--menu:104px;--ligne-deux:.44s;--levee:.66s;--fin-blanc:calc(var(--ligne-deux) + var(--levee));--duree:.14s;--depart:calc(var(--fin-blanc) - var(--duree));--synchro:var(--duree) linear var(--depart) both;--serif:'Cormorant Garamond',Georgia,serif;width:100%;margin:0;padding:0;position:relative;background:#31191a;color:#fffaf3;font:500 16px/1.5 'DM Sans',Arial,sans-serif;text-align:left;-webkit-font-smoothing:antialiased}
+#gb-block-accueil{--bord:clamp(28px,6.6vw,165px);--or:#f3d19a;--vin:#651e20;--menu:104px;--levee:.66s;--duree:.14s;--depart:944ms;--synchro:var(--duree) linear var(--depart) both;--serif:'Cormorant Garamond',Georgia,serif;width:100%;margin:0;padding:0;position:relative;background:#31191a;color:#fffaf3;font:500 16px/1.5 'DM Sans',Arial,sans-serif;text-align:left;-webkit-font-smoothing:antialiased}
 #gb-accueil{isolation:isolate;overflow:hidden;position:relative;display:flex;align-items:center;margin:0;min-height:100vh;min-height:calc(100svh - var(--wp-admin--admin-bar--height,0px));padding:calc(var(--menu) + 52px) var(--bord) 100px;scroll-margin-top:var(--menu)}
 #gb-accueil a{color:inherit;font:inherit;letter-spacing:normal;box-shadow:none;text-decoration:none;text-transform:none;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:0;margin:0;border:0;border-radius:0;background:transparent;transition:background .3s,color .3s,border-color .3s}
 #gb-accueil a:focus-visible{outline:3px solid var(--or);outline-offset:5px}
 #gb-accueil svg{display:block;width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.55;flex:none}
 #gb-accueil .gb-fond,#gb-accueil .gb-vue,#gb-accueil .gb-avant,#gb-accueil .gb-image,#gb-accueil::before{position:absolute;inset:0;width:100%;height:100%;margin:0;padding:0;pointer-events:none;user-select:none;-webkit-user-select:none}
 #gb-accueil .gb-fond{z-index:-2;transform:translateY(var(--decalage,0px))}
-/* Le mot et la photo terminent leur fondu ensemble à la fin de la ligne blanche. */
+/* Frappe rapide : le mot doré et la photo partagent le même fondu. */
 #gb-accueil .gb-image{display:block;max-width:none;object-fit:cover;object-position:50% var(--foyer);border-radius:0}
 #gb-accueil .gb-avant{overflow:hidden}
 #gb-accueil .gb-cuisine>.gb-image{transform-origin:58% 50%}
 @media (prefers-reduced-motion:no-preference){
+ #gb-accueil.gb-pret #gb-hero-title .gb-touche{animation:gb-frappe var(--instant) steps(1,end) both}
  #gb-accueil.gb-pret .gb-avant{animation:gb-fondu var(--synchro)}
  #gb-accueil.gb-pret .gb-avant img{animation:gb-chantier calc(var(--depart) + var(--duree)) linear both}
  #gb-accueil.gb-pret .gb-cuisine>.gb-image{animation:gb-zoom 40s cubic-bezier(.15,.43,.42,1) var(--depart) both}
@@ -40,6 +41,7 @@ body:has(#gb-block-accueil.gb-sommet) #gb-block-menu .site-header nav .button-sm
  #gb-accueil.gb-attente .gb-texte{visibility:hidden}
  #gb-accueil.gb-attente .gb-texte *,#gb-accueil.gb-attente #gb-hero-title>span{animation:none!important}
 }
+@keyframes gb-frappe{from{opacity:0}to{opacity:1}}
 @keyframes gb-fondu{from{opacity:1}to{opacity:0;visibility:hidden}}
 @keyframes gb-apres{from{opacity:0}to{opacity:1}}
 @keyframes gb-chantier{from{transform:scale(1)}to{transform:scale(1.026)}}
@@ -63,10 +65,7 @@ body:has(#gb-block-accueil.gb-sommet) #gb-block-menu .site-header nav .button-sm
 #gb-accueil .gb-liens svg{transition:transform .35s}
 #gb-accueil .gb-principal:hover svg{transform:translate(3px,-3px)}
 #gb-accueil .gb-secondaire:hover svg{transform:translateY(4px)}
-#gb-accueil .gb-texte>* ,#gb-accueil #gb-hero-title>span{animation:gb-lever var(--levee) cubic-bezier(.16,.76,.32,1) both}
-#gb-accueil #gb-hero-title{animation:none}
-#gb-accueil #gb-hero-title>span{animation-delay:.11s}
-#gb-accueil #gb-hero-title>span+span{animation-delay:var(--ligne-deux);animation-timing-function:cubic-bezier(.19,.62,.48,1)}
+#gb-accueil .gb-lieu,#gb-accueil .gb-liens{animation:gb-lever var(--levee) cubic-bezier(.16,.76,.32,1) both}
 #gb-accueil .gb-texte .gb-liens{animation-delay:.74s}
 @keyframes gb-lever{from{transform:translateY(28px);opacity:0}to{transform:none;opacity:1}}
 @media(max-width:1050px){#gb-block-accueil{--menu:82px}#gb-accueil #gb-hero-title{font-size:clamp(65px,9vw,94px)}}
@@ -119,7 +118,33 @@ body:has(#gb-block-accueil.gb-sommet) #gb-block-menu .site-header nav .button-sm
   img.onload=resolve;img.onerror=reject;
  });
 
+ // Seul le texte blanc est découpé. Les espaces gardent leur largeur.
+ const frappe=()=>{
+  const titre=hero.querySelector('#gb-hero-title');
+  titre.setAttribute('aria-label',titre.textContent.trim());
+  let instant=70;
+  for(const ligne of titre.children){
+   ligne.setAttribute('aria-hidden','true');
+   for(const node of [...ligne.childNodes]){
+    if(node.nodeType!==3)continue;
+    const fragment=document.createDocumentFragment();
+    for(const c of node.data){
+     if(c.trim()===''){fragment.append(c);continue}
+     const lettre=document.createElement('span');
+     lettre.className='gb-touche';
+     lettre.textContent=c;
+     lettre.style.setProperty('--instant',instant+'ms');
+     fragment.append(lettre);
+     instant+=46;
+    }
+    node.replaceWith(fragment);
+   }
+  }
+  // Le dernier « n » déclenche simultanément la photo et le mot entier.
+  hero.style.setProperty('--depart',(instant-46)+'ms');
+ };
  const demarrer=()=>{
+  if(!reduce.matches&&photos.every(img=>img.naturalWidth>0))frappe();
   hero.classList.remove('gb-attente');
   if(photos.every(img=>img.naturalWidth>0))hero.classList.add('gb-pret');
   else hero.querySelector('.gb-avant').hidden=true;

@@ -1,6 +1,6 @@
-# Blocs Galiana Brice pour Elementor — Version 7
+# Blocs Galiana Brice pour Elementor — Version 8
 
-Pour synchroniser le mot « après » et la photo de la cuisine rénovée, remplacer uniquement le widget HTML **Accueil**. Le fondu de 140 ms se termine en même temps que la ligne blanche.
+Remplacer uniquement le widget HTML **Accueil**. « Chaque avant mérite son » apparaît lettre par lettre. Dès le dernier « n », le mot « après » et la cuisine rénovée apparaissent ensemble en 140 ms.
 
 Pour la nouvelle alternance crème et bordeaux, remplacer uniquement les widgets **À propos** et **Contact**. Les réglages SMTP et l’extension du formulaire restent identiques.
 

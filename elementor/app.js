@@ -17,7 +17,7 @@
   }
   async function codeFor(block){
     if(!cache.has(block.file)){
-      const response=await fetch('blocs/'+block.file+'?v=7',{cache:'no-store'});
+      const response=await fetch('blocs/'+block.file+'?v=8',{cache:'no-store'});
       if(!response.ok)throw new Error('Le code n’a pas pu être chargé. Actualise cette page.');
       cache.set(block.file,await response.text());
     }
@@ -49,7 +49,7 @@
     });
     return article;
   }
-  fetch('catalogue.json?v=7',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('Chargement impossible. Actualise cette page.');return r.json()}).then(blocks=>{
+  fetch('catalogue.json?v=8',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('Chargement impossible. Actualise cette page.');return r.json()}).then(blocks=>{
     cards.replaceChildren();
     for(const block of blocks){if(block.bonus){const label=document.createElement('p');label.className='section-label';label.textContent='PAGE DEVIS GRATUIT · À PART';cards.append(label)}cards.append(makeCard(block))}
     if(blocks.some(b=>'#'+b.id===location.hash))document.getElementById(location.hash.slice(1))?.scrollIntoView({block:'center',behavior:'instant'});
