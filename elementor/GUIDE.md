@@ -1,4 +1,6 @@
-# Blocs Galiana Brice pour Elementor — Version 6
+# Blocs Galiana Brice pour Elementor — Version 7
+
+Pour synchroniser le mot « après » et la photo de la cuisine rénovée, remplacer uniquement le widget HTML **Accueil**. Le fondu de 140 ms se termine en même temps que la ligne blanche.
 
 Pour la nouvelle alternance crème et bordeaux, remplacer uniquement les widgets **À propos** et **Contact**. Les réglages SMTP et l’extension du formulaire restent identiques.
 
