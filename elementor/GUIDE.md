@@ -1,6 +1,6 @@
-# Blocs Galiana Brice pour Elementor — Version 8
+# Blocs Galiana Brice pour Elementor — Version 9
 
-Remplacer uniquement le widget HTML **Accueil**. « Chaque avant mérite son » apparaît lettre par lettre. Dès le dernier « n », le mot « après » et la cuisine rénovée apparaissent ensemble en 140 ms.
+Remplacer uniquement le widget HTML **Accueil**. Le texte blanc se tape rapidement, puis « après. » à raison de 130 ms par frappe. Le fondu entre les photos dure 650 ms, du « a » au point final.
 
 Pour la nouvelle alternance crème et bordeaux, remplacer uniquement les widgets **À propos** et **Contact**. Les réglages SMTP et l’extension du formulaire restent identiques.
 
